@@ -1,0 +1,93 @@
+{
+  "root": "my-app",
+  "entries": [
+    {
+      "path": "app/layout.tsx",
+      "note": "Root layout, wraps every page and must render <html> and <body>"
+    },
+    {
+      "path": "app/page.tsx",
+      "note": "Home page at /"
+    },
+    {
+      "path": "app/loading.tsx",
+      "note": "Loading UI shown while a route segment streams"
+    },
+    {
+      "path": "app/error.tsx",
+      "note": "Error boundary for the segment (client component)"
+    },
+    {
+      "path": "app/global-error.tsx",
+      "note": "Catches errors in the root layout"
+    },
+    {
+      "path": "app/not-found.tsx",
+      "note": "Rendered for 404 responses"
+    },
+    {
+      "path": "app/globals.css",
+      "note": "Global styles imported by the root layout"
+    },
+    {
+      "path": "app/about/page.tsx",
+      "note": "Serves /about"
+    },
+    {
+      "path": "app/blog/page.tsx",
+      "note": "Serves /blog"
+    },
+    {
+      "path": "app/blog/[slug]/page.tsx",
+      "note": "Dynamic segment, serves /blog/any-post"
+    },
+    {
+      "path": "app/blog/_components/PostCard.tsx",
+      "note": "Private folder, never a route"
+    },
+    {
+      "path": "app/dashboard/layout.tsx",
+      "note": "Nested layout shared by all /dashboard routes"
+    },
+    {
+      "path": "app/dashboard/settings/page.tsx",
+      "note": "Serves /dashboard/settings"
+    },
+    {
+      "path": "app/(marketing)/pricing/page.tsx",
+      "note": "Route group: (marketing) is omitted from the URL, which is /pricing"
+    },
+    {
+      "path": "app/api/posts/route.ts",
+      "note": "Route handler, serves /api/posts"
+    },
+    {
+      "path": "components/",
+      "note": "Shared React components, outside the app/ routing tree"
+    },
+    {
+      "path": "lib/",
+      "note": "Utilities, database and API clients"
+    },
+    {
+      "path": "public/",
+      "note": "Static files served from the site root, such as /logo.svg"
+    },
+    {
+      "path": "proxy.ts",
+      "note": "Runs before matched requests (was middleware.ts)"
+    },
+    {
+      "path": "next.config.js",
+      "note": "Next.js configuration"
+    },
+    {
+      "path": "package.json",
+      "note": "Dependencies and scripts"
+    },
+    {
+      "path": "tsconfig.json",
+      "note": "TypeScript settings and the @/ path alias"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "asOf": 1793842728876,
+  "headlines": [
+    {
+      "published": "2026-11-04",
+      "source": "scientificamerican.com",
+      "title": "Could SpaceX's retirement of Falcon 9 spark a launch crisis?",
+      "url": "https://www.scientificamerican.com/article/could-spacexs-retirement-of-falcon-9-spark-a-launch-crisis/"
+    },
+    {
+      "published": "2026-11-03",
+      "source": "space.com",
+      "title": "Do we know how many Starship launches SpaceX will need to get NASA astronauts to the moon? No. Will its refuelling plan be simple? Also no.",
+      "url": "https://www.space.com/space-exploration/artemis/do-we-know-how-many-starship-launches-spacex-will-need-to-get-nasa-astronauts-to-the-moon-no-will-its-refuelling-plan-be-simple-also-no"
+    },
+    {
+      "published": "2026-10-29",
+      "source": "space.com",
+      "title": "SpaceX fires up Starship upper stage ahead of landmark Flight 15 test launch",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-starship-upper-stage-ahead-of-landmark-flight-15-test-launch-video"
+    }
+  ],
+  "range": "week",
+  "topic": "SpaceX Starship"
+}

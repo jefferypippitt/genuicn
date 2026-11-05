@@ -71,6 +71,69 @@ export function normalizeLanguage(language: string | null | undefined): string {
   return ALIASES[key] ?? (key || "text");
 }
 
+/**
+File extensions, and the few whole names (Dockerfile), mapped to a language, for when the model names the file but not its language.
+*/
+const BY_EXTENSION: Record<string, string> = {
+  bash: "bash",
+  c: "c",
+  cc: "cpp",
+  cjs: "javascript",
+  cpp: "cpp",
+  cs: "csharp",
+  css: "css",
+  cts: "typescript",
+  dockerfile: "dockerfile",
+  go: "go",
+  gql: "graphql",
+  graphql: "graphql",
+  h: "c",
+  hpp: "cpp",
+  htm: "html",
+  html: "html",
+  java: "java",
+  js: "javascript",
+  json: "json",
+  jsonc: "json",
+  jsx: "jsx",
+  kt: "kotlin",
+  md: "markdown",
+  mdx: "markdown",
+  mjs: "javascript",
+  mts: "typescript",
+  php: "php",
+  ps1: "powershell",
+  py: "python",
+  rb: "ruby",
+  rs: "rust",
+  scss: "css",
+  sh: "bash",
+  sql: "sql",
+  svelte: "svelte",
+  swift: "swift",
+  toml: "toml",
+  ts: "typescript",
+  tsx: "tsx",
+  vue: "vue",
+  yaml: "yaml",
+  yml: "yaml",
+  zsh: "bash",
+};
+
+/**
+The language a file is written in, from its name: `app/page.tsx` is tsx. Null when the name doesn't say.
+*/
+export function languageFromFilename(
+  filename: string | null | undefined
+): string | null {
+  const name = filename?.trim().split(/[\\/]/u).at(-1)?.toLowerCase() ?? "";
+  if (name === "dockerfile" || name.startsWith("dockerfile.")) {
+    return "dockerfile";
+  }
+  const dot = name.lastIndexOf(".");
+  return dot > 0 ? (BY_EXTENSION[name.slice(dot + 1)] ?? null) : null;
+}
+
 export function languageLook(language: string): LanguageLook {
   return LOOKS[language] ?? { color: "#8b949e", label: language };
 }

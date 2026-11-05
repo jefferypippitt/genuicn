@@ -1,0 +1,150 @@
+{
+  "turns": [
+    {
+      "chunks": [
+        {
+          "chunk": {
+            "type": "start",
+            "messageId": "MMse2mwjG3d1LfVQ"
+          },
+          "wait": 4
+        },
+        {
+          "chunk": {
+            "type": "start-step"
+          },
+          "wait": 1017
+        },
+        {
+          "chunk": {
+            "type": "custom",
+            "kind": "anthropic.message_start",
+            "providerMetadata": {
+              "anthropic": {
+                "id": "msg_011CgijXPAUVNfqcQ2jd6QYZ",
+                "model": "claude-haiku-5-5",
+                "usage": {
+                  "input_tokens": 11370,
+                  "cache_creation_input_tokens": 0,
+                  "cache_read_input_tokens": 0,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 0
+                  },
+                  "output_tokens": 7,
+                  "service_tier": "standard",
+                  "inference_geo": "global",
+                  "speed": "standard"
+                }
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-start",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": ""
+          },
+          "wait": 1500
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": "",
+            "providerMetadata": {
+              "anthropic": {
+                "signature": "CAQS9AoKEAgTGAI4AUIIdGhpbmtpbmcSDIetpEU+o2n2X/9rOhoM1ywElhZD6WhtSPOMIjDV/oG4bUNkY7E3SNvT+1M4c3qoalDxQC+18cGd9dkPIRQrq/GQlrfB+R/lELJavbUqkQp07BDrbxMpKf2dtOikz/29guiQjpeX+CJ4FAMD+oES4qxra93MiNWU4N4PZ9puYAX2E7lbH1a6gX2LXV0Rb8AZvTdFmSkta1KV8wBmmI9J13CjhSlQS0s7Tc8zKUBkQmuQu5Yj9UeDhaXJxF4pBBCci/L+pyoBpQDkSMPrK+8xUVfzenXXMezPxRF9bERwg3E7PtfSzudXOg7qsHeRctjf3yEP4zuaf7yZ2N6+bB6eZwof6bj4SvLV4eGI6f0GR7f0q05fkEtk3XEhxQgf2qa71IjrJ09JdIpEoA5O3dpHRO21CRzNgZcwv0uxgzP48Rs7ic+qJhbUZ3VrJv5Vk189xo4WQxVMErstuhv6kfGDLJRTtSRHrqdnqz69SHBVEVk8yz3jJJ6ka0/tC9xbR6O1lYMsWeM9/h02VNVcBf+BFNtCRNJudrh7F2j6CVUm5eUa3cUKhQM6cI2cDYKzDqSYXJBLn9vAmCOPp23jjjlm5e4ZE6oIJ7ZETnyrLI/5vPRnS2yM50/L5+Pruaqn19ayU4lrgYjjNLFsjFT76C3Bnt8TdsQak6eFf1HOxHvyc8sqlYunhuZ2raHme5jDJkBXxSjCRlmR3ce7UPCWV70FpnfHiVxjcNol1kcuGjrlIwJdh31Qbxb/TTeN4QPDLcD6c/gyShOh7Ir5CMtRJQ+X/ggNFoE6v0R4zj0ygKvmrZlu4t6upC9XdLbAzzPUyNKRCn6EXxnym9inlleuOt5y8Qos5UPYFSPdfMiozPtdvCTbDCHMKn1B7hqD2A/9xVszAtdz/W7JBSgFOdSRk04esYYQ+0nz7xY03swVSHuCWOCo7dqx/rvJ7rOAHXKpkVr+Zj0Na6+fUBhdjA6jNX1HFIst50W5s1g5qfDBoucgCmAdJDOs+A6C/py5PrsWiXTphIez/OUngC9CFBliO6b77mNzNhxKMZGUxn+/bjUmpFZgzuPBV7bQ6aAFhQyTbwUat/nY0YyJ8WfAjsarbnVVL7GYoGaUH0IbrHbWQSU5AfG3NIU9RpvqmDybA1UXAx3NgkVyHmWxZefTm+7nDqlQ6cISWY/qAz8QGnOn+zYw6SxIHKhF0dGt97jm5aCV8po70XjAMLhXk+RRFzOdFURVgaa4huGpqdiIOEvB2zICRizTEaOgoCBi4ErNwE9i5vsyH4mexCM79sOEAxgoqvJerH7KI6k+DdonSah//6ekdGt51HiGUxclJT0hZAomZ/JAUwiiJZzq1NZ80I8S1V/GcTaei+9Mixjv+rndhq4uUmchOdg4pxw6YlKRRGoYfsGi849R01seaZgtHDBTcPh5ybK68wJVwhXE3Mpo0T8R8Aiu6pUKeYvwCqYhV6yp7OS8bcMeUbm4M6+5D3y8wqqLmDfgyVJaQSVhd3LOUo/kBgDLIFx7wSKu7B3qkRbCkYkAd3aIPNR4Xxq++qRzs8m0TWzytldhesjRkMZQU7Plqyo9txytchgL2LJKbZshLFLPlQJB/xLi1VVP+NQPnYvwxckCmVJmiS27X9fpqDvO1p9hV0q/rMyhllfU0Xof5JSU4TD9kvr0/WTW3N9a+ExtmMP8dODmNWBakHaxvHdFN7j+O3nE8dQnNp6F0/z8KTYPsdEwpYfJFp0oMD0Ro5LWRYZ89vB14sQ5DHz6ofZC1Ttr40AC+azu6inKx48F1MDFJk80nSs0L0qAFe3AW8x+fYzK1pIvjLQmqDjW8+ityvSbGAE="
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-end",
+            "id": "0"
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "text-start",
+            "id": "1"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-end",
+            "id": "1"
+          },
+          "wait": 67
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/root",
+                "value": "diff-loaduser"
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/diff-loaduser",
+                "value": {
+                  "type": "DiffCard",
+                  "props": {
+                    "filename": "loadUser.js",
+                    "firstLine": 1,
+                    "language": "javascript",
+                    "original": "function loadUser(id) {\n  return fetch(`/api/users/${id}`)\n    .then((res) => res.json())\n    .then((data) => data.user);\n}",
+                    "updated": "async function loadUser(id) {\n  const res = await fetch(`/api/users/${id}`);\n  const data = await res.json();\n  return data.user;\n}"
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 277
+        },
+        {
+          "chunk": {
+            "type": "finish-step"
+          },
+          "wait": 7
+        },
+        {
+          "chunk": {
+            "type": "finish",
+            "finishReason": "stop"
+          },
+          "wait": 0
+        }
+      ],
+      "prompt": "Make this async/await:\n\nfunction loadUser(id) {\n  return fetch(`/api/users/${id}`)\n    .then((res) => res.json())\n    .then((data) => data.user);\n}"
+    }
+  ],
+  "version": 1,
+  "responsesByUrl": {}
+}

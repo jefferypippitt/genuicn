@@ -60,6 +60,10 @@ const CREDITED_SOURCES: readonly (readonly [string, string])[] = [
     "Area chart",
     "uses World Bank data, which is under CC BY 4.0. Credit the World Bank.",
   ],
+  [
+    "Converter",
+    "uses Frankfurter for the European Central Bank's reference rates. The ECB allows reuse when you name it as the source.",
+  ],
 ];
 
 const UNOFFICIAL_SOURCES: readonly (readonly [string, string])[] = [
@@ -178,9 +182,9 @@ export default function InstallationPage() {
 
       <DocSection title="Public apps need bot protection">
         <p className="text-muted-foreground">
-          The chat route and the chart card routes call a model with your key.
-          The chart routes also use your Parallel key. Anyone who can reach
-          these routes can spend your credits.
+          The chat route, the chart card routes, and the News route call a model
+          with your key. The chart and News routes also use your Parallel key.
+          Anyone who can reach these routes can spend your credits.
         </p>
         <p className="text-muted-foreground">
           Before you deploy a public app, protect these routes. On Vercel, use{" "}

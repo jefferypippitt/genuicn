@@ -1,0 +1,277 @@
+{
+  "turns": [
+    {
+      "chunks": [
+        {
+          "chunk": {
+            "type": "start",
+            "messageId": "fOnV6vsnkXxAUmuq"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "start-step"
+          },
+          "wait": 753
+        },
+        {
+          "chunk": {
+            "type": "custom",
+            "kind": "anthropic.message_start",
+            "providerMetadata": {
+              "anthropic": {
+                "id": "msg_011CgivkgvxnVekKZa2EXeLE",
+                "model": "claude-haiku-5-5",
+                "usage": {
+                  "input_tokens": 11708,
+                  "cache_creation_input_tokens": 0,
+                  "cache_read_input_tokens": 0,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 0
+                  },
+                  "output_tokens": 2,
+                  "service_tier": "standard",
+                  "inference_geo": "global",
+                  "speed": "standard"
+                }
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-start",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": ""
+          },
+          "wait": 678
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": "",
+            "providerMetadata": {
+              "anthropic": {
+                "signature": "CAQS+AcKEAgTGAI4AUIIdGhpbmtpbmcSDBsrgn9bvoY/jXW8VRoMfwHlAoHguafdymCDIjCW16oBzcCamJM9BqlBn1nUxc9znwVWcmhTfa8S5Ztt20Do8LHCCnIRfnKF0gNam+IqlQfHCsJgAHa5Q/0rgwb927bMUdTwogxaPgRHLlT49egOM+I8Cytn0sVvL7fv5z93LWKQ2xMlCNS6r3EgqWzERUA0LzPVK3Pf1q8pgoXiF4dszMmLvYNUNtBxTOvqnKrOEK0WpdxA6WAQaSxKm+DkjnZyQh4rtET4/SwI/DLj8CzaYUlgCvLpIHVodWqSeB8fgB+k3YuxxUjn4TmDkt1N/4oAonUcsR1AjRMIKJzfsg4IhUySJ+BxLi/PloYUj9dMCZ+KMvA/Gq6C/4jVgG7QjD2mpD4lWFbLwQWOjTBAiVnu88v6AY07IFpWOr/kMFucyacavFhP7/6lf8YyOZD1RUAHPlNOw/hlCDQNl+0Zj08nl7WotN0Qwmu+eJbQ+8MNVbRypLWYD/J/K2Gfilt76VEJV/PJaSO22cFyjKprib4Oxm5nSMPwmx4n8WencCsdVfqASzYB5yTnLWzTgbzu5pWH/bW+OAQGw7Q4bDqdGXS8VXAcPIniWLuirKUQEJCura0c5kn8tLm6vMJpKGldASyukxR+MsXsbfRVLjJsBEJWDGND6/7keOrRDjYOjy97PnR5SnJcYs7rQHZ2KVszU3lP1R3gI7zkOyZOWZx5RbUSkQjw0S8DLW/SfmPY84X5/JuHtCjVvxMwHoPWrgyTmSPgWnhwTOUGZRxzT2n/d5c3a49mI0K1NQ5c5XmYwhLJGYTx91RmMMLKsWTZwBH32TaD7+/HO+0PYhwvqWiezumHTpD2BOs/p1HuLYXtPI2smO7CmVW1JvQeHBuORs4OtqUWLlmlC9ktQRRHmEDDxy6wdo2FZ4PCHa16NOExFC35Fghw0OztUnxLTLnJZF0UuZnomzwp0RVoqRo1AuP2Y6NamVAx96KRQ+Kb42yvG0KSiyNARJZ4u4eCCIWBCKCYE55T2CcM/sulI2QzKpLQZsx8rh5QrSWKl/iP5zA31n5Nm7+a+xGJCBHVE8UL/gzaAZBRgjb23lr6khVr6g/3YTxRixRne82FfLh3hWLtNfPLAwPVmuknPpWH9l7QLPuYg8E9LFb8e62YYyRY+E30Fc+OPLMobhnabXrtWkZzeQ/do7Eq+6kuo6ubPb4bVU5uP98rp95EMV+/dOU5gVKOgInAENOoiY1rPuaopJhg+AIfdEUvtqMuq/nFiIHhD7Q9HgHgonXY8GuuuqAqvfMO8Zbq/kvmvow6huO8NS1eX6ALqWUG0rAfZhgB"
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-end",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-start",
+            "id": "1"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-end",
+            "id": "1"
+          },
+          "wait": 66
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/root",
+                "value": "news"
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/news",
+                "value": {
+                  "type": "NewsCard",
+                  "props": {
+                    "range": "day",
+                    "topic": "artificial intelligence"
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 141
+        },
+        {
+          "chunk": {
+            "type": "finish-step"
+          },
+          "wait": 3
+        },
+        {
+          "chunk": {
+            "type": "finish",
+            "finishReason": "stop"
+          },
+          "wait": 0
+        }
+      ],
+      "prompt": "What happened in AI today?"
+    }
+  ],
+  "version": 1,
+  "responsesByUrl": {
+    "/api/news?range=day&topic=artificial+intelligence": {
+      "asOf": 1793842761752,
+      "headlines": [
+        {
+          "published": "2026-11-05",
+          "source": "abc.net.au",
+          "title": "City of Geelong uses artificial intelligence to find and measure potholes",
+          "url": "https://www.abc.net.au/news/2026-11-05/geelong-council-artificial-intelligence-potholes/107346370"
+        },
+        {
+          "published": "2026-11-04",
+          "source": "politico.com",
+          "title": "'AI earthquake': Democrats eye a Silicon Valley reckoning",
+          "url": "https://www.politico.com/news/2026/11/04/democrats-eye-a-silicon-valley-ai-reckoning-01148624"
+        },
+        {
+          "published": "2026-11-04",
+          "source": "euronews.com",
+          "title": "'Sovereign AI agents' could evade every kill switch and threaten national security, report warns",
+          "url": "http://www.euronews.com/2026/11/04/sovereign-ai-agents-could-evade-every-kill-switch-and-threaten-national-security-report-wa"
+        },
+        {
+          "published": "2026-11-04",
+          "source": "reuters.com",
+          "title": "India cybercrime agency warns financial firms of AI-driven cyberattacks",
+          "url": "https://www.reuters.com/5f374b32b07b/legal/government/india-cybercrime-agency-warns-financial-firms-ai-attacks-2026-11-04/"
+        },
+        {
+          "published": "2026-11-04",
+          "source": "scmp.com",
+          "title": "Tencent unveils Hy4 as open-weight AI race with DeepSeek, Z.ai, Alibaba heats up",
+          "url": "https://www.scmp.com/tech/big-tech/article/3373227/tencent-unveils-hy4-open-weight-ai-race-deepseek-zai-alibaba-heats?module=china_future_tech&pgtype=homepage"
+        },
+        {
+          "published": "2026-11-04",
+          "source": "bloomberg.com",
+          "title": "AI Data Center Boom Set for Upheaval After US Election Rout",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-04/ai-data-center-boom-is-set-for-upheaval-after-us-election-rout"
+        }
+      ],
+      "range": "day",
+      "topic": "artificial intelligence"
+    },
+    "/api/news?range=week&topic=artificial+intelligence": {
+      "asOf": 1793842778187,
+      "headlines": [
+        {
+          "published": "2026-11-04",
+          "source": "washingtonpost.com",
+          "title": "Silicon Valley Promises AI Will Cure Disease. Drugmaker CEOs Aren't Buying It.",
+          "url": "https://www.washingtonpost.com/technology/2026/10/29/anthropic-other-ai-firms-agreed-slow-down-ai-it-didnt-happen/"
+        },
+        {
+          "published": "2026-11-03",
+          "source": "cnbc.com",
+          "title": "Apple warns of risks related to AI agents behaving in 'unintended or unpredictable' ways",
+          "url": "https://www.cnbc.com/2026/11/03/apple-warns-of-ai-agents-behave-in-unintended-or-unpredictable-ways.html"
+        },
+        {
+          "published": "2026-11-03",
+          "source": "thehindu.com",
+          "title": "Anthropic warns AI could outpace human control in developing successor models",
+          "url": "https://www.thehindu.com/business/Industry/anthropic-warns-ai-could-outpace-human-control-in-developing-successor-models/article71661067.ece"
+        },
+        {
+          "published": "2026-11-03",
+          "source": "nytimes.com",
+          "title": "Google Will Turn Off Search for Schools That Reject A.I.",
+          "url": "https://www.nytimes.com/2026/11/03/us/google-search-schools-restrict-ai.html"
+        },
+        {
+          "published": "2026-11-03",
+          "source": "bloomberg.com",
+          "title": "Wall Street CEOs, Big Money Managers Divided Over AI Risks",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-03/wall-street-ceos-big-global-money-managers-debate-ai-risks"
+        },
+        {
+          "published": "2026-10-30",
+          "source": "france24.com",
+          "title": "Shock, vindication, regret: Scientists react to AI roiling life's work",
+          "url": "https://www.france24.com/en/live-news/20261030-shock-vindication-regret-scientists-react-to-ai-roiling-life-s-work"
+        }
+      ],
+      "range": "week",
+      "topic": "artificial intelligence"
+    },
+    "/api/news?range=month&topic=artificial+intelligence": {
+      "asOf": 1793842788250,
+      "headlines": [
+        {
+          "published": "2026-11-05",
+          "source": "abc.net.au",
+          "title": "City of Geelong uses artificial intelligence to find and measure potholes",
+          "url": "https://www.abc.net.au/news/2026-11-05/geelong-council-artificial-intelligence-potholes/107346370"
+        },
+        {
+          "published": "2026-11-04",
+          "source": "politico.com",
+          "title": "'AI earthquake': Democrats eye a Silicon Valley reckoning",
+          "url": "https://www.politico.com/news/2026/11/04/democrats-eye-a-silicon-valley-ai-reckoning-01148624"
+        },
+        {
+          "published": "2026-11-04",
+          "source": "bbc.co.uk",
+          "title": "EU rules on Artificial Intelligence devices will apply in NI",
+          "url": "https://www.bbc.co.uk/news/articles/c8x23zqxwdlro"
+        },
+        {
+          "published": "2026-11-03",
+          "source": "bloomberg.com",
+          "title": "Wall Street CEOs, Big Money Managers Divided Over AI Risks",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-03/wall-street-ceos-big-global-money-managers-debate-ai-risks"
+        },
+        {
+          "published": "2026-11-03",
+          "source": "techcrunch.com",
+          "title": "Anthropic is working on a system to prove AI models' identity",
+          "url": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity"
+        },
+        {
+          "published": "2026-11-03",
+          "source": "cnbc.com",
+          "title": "Blackstone president calls for more equity to fund AI buildout as debt risks mount",
+          "url": "https://www.cnbc.com/2026/11/03/equity-ai-debt-blackstone-pimco-financing.html"
+        }
+      ],
+      "range": "month",
+      "topic": "artificial intelligence"
+    }
+  }
+}

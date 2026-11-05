@@ -23,6 +23,7 @@ export const config = {
     "/api/chat",
     "/api/area-chart",
     "/api/bar-chart",
+    "/api/news",
     "/api/pie-chart",
     "/api/radar-chart",
     "/api/radial-chart",

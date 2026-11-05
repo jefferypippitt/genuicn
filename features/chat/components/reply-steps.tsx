@@ -277,6 +277,8 @@ What a card with nothing to look up has the model write, for the minimal steps: 
 */
 const WRITTEN: Record<string, string> = {
   CodeBlockCard: "code",
+  DiffCard: "changes",
+  FileTreeCard: "file tree",
   TerminalCard: "commands",
 };
 

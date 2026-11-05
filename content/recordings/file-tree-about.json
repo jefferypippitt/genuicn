@@ -1,0 +1,225 @@
+{
+  "turns": [
+    {
+      "chunks": [
+        {
+          "chunk": {
+            "type": "start",
+            "messageId": "rtf66XUAHuC4PVUZ"
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "start-step"
+          },
+          "wait": 626
+        },
+        {
+          "chunk": {
+            "type": "custom",
+            "kind": "anthropic.message_start",
+            "providerMetadata": {
+              "anthropic": {
+                "id": "msg_011CgijYjqxvTet5Drky6DfR",
+                "model": "claude-haiku-5-5",
+                "usage": {
+                  "input_tokens": 11401,
+                  "cache_creation_input_tokens": 0,
+                  "cache_read_input_tokens": 0,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 0
+                  },
+                  "output_tokens": 6,
+                  "service_tier": "standard",
+                  "inference_geo": "global",
+                  "speed": "standard"
+                }
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-start",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": ""
+          },
+          "wait": 1500
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": "",
+            "providerMetadata": {
+              "anthropic": {
+                "signature": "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"
+              }
+            }
+          },
+          "wait": 7
+        },
+        {
+          "chunk": {
+            "type": "reasoning-end",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-start",
+            "id": "1"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-end",
+            "id": "1"
+          },
+          "wait": 56
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/root",
+                "value": "cards"
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/cards",
+                "value": {
+                  "type": "CardGroup",
+                  "props": {},
+                  "children": ["tree", "diff-home", "code-about"]
+                }
+              }
+            }
+          },
+          "wait": 144
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/tree",
+                "value": {
+                  "type": "FileTreeCard",
+                  "props": {
+                    "root": "my-app",
+                    "entries": [
+                      {
+                        "path": "app/layout.tsx"
+                      },
+                      {
+                        "path": "app/page.tsx",
+                        "status": "modified",
+                        "note": "Add link to /about"
+                      },
+                      {
+                        "path": "app/about/page.tsx",
+                        "status": "added",
+                        "note": "New About page"
+                      }
+                    ]
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 373
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/diff-home",
+                "value": {
+                  "type": "DiffCard",
+                  "props": {
+                    "filename": "app/page.tsx",
+                    "language": "tsx",
+                    "firstLine": 1,
+                    "original": "export default function Home() {\n  return (\n    <main>\n      <h1>Welcome</h1>\n      <p>Thanks for stopping by.</p>\n    </main>\n  );\n}",
+                    "updated": "import Link from \"next/link\";\n\nexport default function Home() {\n  return (\n    <main>\n      <h1>Welcome</h1>\n      <p>Thanks for stopping by.</p>\n      <Link href=\"/about\">About this site</Link>\n    </main>\n  );\n}"
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 620
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/code-about",
+                "value": {
+                  "type": "CodeBlockCard",
+                  "props": {
+                    "filename": "app/about/page.tsx",
+                    "language": "tsx",
+                    "code": "import Link from \"next/link\";\n\nexport default function About() {\n  return (\n    <main>\n      <h1>About</h1>\n      <p>This site is a small demo built with Next.js.</p>\n      <Link href=\"/\">Back to home</Link>\n    </main>\n  );\n}"
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 439
+        },
+        {
+          "chunk": {
+            "type": "finish-step"
+          },
+          "wait": 6
+        },
+        {
+          "chunk": {
+            "type": "finish",
+            "finishReason": "stop"
+          },
+          "wait": 0
+        }
+      ],
+      "prompt": "Add an /about page to my Next.js app and link to it from the home page. Here's app/page.tsx:\n\nexport default function Home() {\n  return (\n    <main>\n      <h1>Welcome</h1>\n      <p>Thanks for stopping by.</p>\n    </main>\n  );\n}"
+    }
+  ],
+  "version": 1,
+  "responsesByUrl": {}
+}

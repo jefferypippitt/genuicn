@@ -1322,6 +1322,213 @@
         }
       ],
       "docs": "Turn the card on in the chat (one line in each file, see the comments in them):\n\n  features/chat/chat-catalog.ts:   TerminalCard: terminalCatalogEntry\n  features/chat/chat-registry.tsx: TerminalCard: ({ props, loading }) => <TerminalCard steps={props.steps} shell={props.shell} cwd={props.cwd} streaming={loading} />\n\nThe model writes the commands, so there is no API route and no API key."
+    },
+    {
+      "name": "diff",
+      "type": "registry:block",
+      "title": "Diff",
+      "description": "A diff card for json-render chats: one file's change, with the lines added and removed, the changed words marked, Shiki highlighting, unchanged code folded, and a copy button for the new version.",
+      "dependencies": ["zod", "shiki"],
+      "registryDependencies": ["utils"],
+      "files": [
+        {
+          "path": "features/diff/components/diff-card.tsx",
+          "type": "registry:component",
+          "target": "features/diff/components/diff-card.tsx"
+        },
+        {
+          "path": "features/diff/diff-catalog.ts",
+          "type": "registry:lib",
+          "target": "features/diff/diff-catalog.ts"
+        },
+        {
+          "path": "features/diff/diff-schema.ts",
+          "type": "registry:lib",
+          "target": "features/diff/diff-schema.ts"
+        },
+        {
+          "path": "features/code-block/code-block-highlight.ts",
+          "type": "registry:lib",
+          "target": "features/code-block/code-block-highlight.ts"
+        },
+        {
+          "path": "features/code-block/code-block-schema.ts",
+          "type": "registry:lib",
+          "target": "features/code-block/code-block-schema.ts"
+        },
+        {
+          "path": "lib/card-frame.ts",
+          "type": "registry:lib",
+          "target": "lib/card-frame.ts"
+        }
+      ],
+      "docs": "Turn the card on in the chat (one line in each file, see the comments in them):\n\n  features/chat/chat-catalog.ts:   DiffCard: diffCatalogEntry\n  features/chat/chat-registry.tsx: DiffCard: ({ props, loading }) => <DiffCard filename={props.filename} firstLine={props.firstLine} language={props.language} original={props.original} updated={props.updated} streaming={loading} />\n\nThe model writes the code before and after; the card works out the diff, so there is no API route and no API key."
+    },
+    {
+      "name": "file-tree",
+      "type": "registry:block",
+      "title": "File tree",
+      "description": "A file tree card for json-render chats: a project's folders and files as an editor's sidebar shows them, with the files a change touches marked added, modified, renamed or deleted, and a copy button for the tree as text.",
+      "dependencies": ["zod"],
+      "registryDependencies": ["utils"],
+      "files": [
+        {
+          "path": "features/file-tree/components/file-tree-card.tsx",
+          "type": "registry:component",
+          "target": "features/file-tree/components/file-tree-card.tsx"
+        },
+        {
+          "path": "features/file-tree/file-tree-catalog.ts",
+          "type": "registry:lib",
+          "target": "features/file-tree/file-tree-catalog.ts"
+        },
+        {
+          "path": "features/file-tree/file-tree-schema.ts",
+          "type": "registry:lib",
+          "target": "features/file-tree/file-tree-schema.ts"
+        },
+        {
+          "path": "lib/card-frame.ts",
+          "type": "registry:lib",
+          "target": "lib/card-frame.ts"
+        }
+      ],
+      "docs": "Turn the card on in the chat (one line in each file, see the comments in them):\n\n  features/chat/chat-catalog.ts:   FileTreeCard: fileTreeCatalogEntry\n  features/chat/chat-registry.tsx: FileTreeCard: ({ props, loading }) => <FileTreeCard entries={props.entries} root={props.root} streaming={loading} />\n\nThe model writes the paths; the card builds the folders, so there is no API route and no API key."
+    },
+    {
+      "name": "converter",
+      "type": "registry:block",
+      "title": "Converter",
+      "description": "A unit and currency converter card for json-render chats: exact unit conversions worked out in the card (length, weight, volume, temperature, speed, area, data and time) and today's ECB exchange rate with a 30-day trend, with its API route in front of Frankfurter.",
+      "dependencies": ["zod", "server-only"],
+      "registryDependencies": [
+        "utils",
+        "https://www.fluidfunctionalism.com/r/base/select.json"
+      ],
+      "files": [
+        {
+          "path": "features/converter/components/converter-card.tsx",
+          "type": "registry:component",
+          "target": "features/converter/components/converter-card.tsx"
+        },
+        {
+          "path": "features/converter/converter-catalog.ts",
+          "type": "registry:lib",
+          "target": "features/converter/converter-catalog.ts"
+        },
+        {
+          "path": "features/converter/converter-steps.ts",
+          "type": "registry:lib",
+          "target": "features/converter/converter-steps.ts"
+        },
+        {
+          "path": "features/converter/converter-requests.ts",
+          "type": "registry:lib",
+          "target": "features/converter/converter-requests.ts"
+        },
+        {
+          "path": "features/converter/converter-queries.ts",
+          "type": "registry:lib",
+          "target": "features/converter/converter-queries.ts"
+        },
+        {
+          "path": "features/converter/converter-schema.ts",
+          "type": "registry:lib",
+          "target": "features/converter/converter-schema.ts"
+        },
+        {
+          "path": "features/converter/converter-units.ts",
+          "type": "registry:lib",
+          "target": "features/converter/converter-units.ts"
+        },
+        {
+          "path": "app/api/exchange-rate/route.ts",
+          "type": "registry:page",
+          "target": "app/api/exchange-rate/route.ts"
+        },
+        {
+          "path": "lib/card-frame.ts",
+          "type": "registry:lib",
+          "target": "lib/card-frame.ts"
+        }
+      ],
+      "docs": "Turn the card on in the chat (one line in each file, see the comments in them):\n\n  features/chat/chat-catalog.ts:   ConverterCard: converterCatalogEntry\n  features/chat/chat-registry.tsx: ConverterCard: ({ props, loading }) => <ConverterCard amount={props.amount} from={props.from} to={props.to} streaming={loading} />\n  features/chat/chat-steps.ts:     ConverterCard: converterLookup\n\nUnits convert in the card with exact factors. Currency rates load from /api/exchange-rate (installed at app/api/exchange-rate/route.ts), backed by Frankfurter's free ECB reference rates for 30 currencies. No API key needed."
+    },
+    {
+      "name": "news",
+      "type": "registry:block",
+      "title": "News",
+      "description": "A live news card for json-render chats: the latest headlines on any topic with each one's site and date, and a 24h/Week/Month switch, with its API route that searches the web with Parallel and lets a small model keep the real, recent, distinct articles.",
+      "dependencies": [
+        "zod",
+        "server-only",
+        "ai",
+        "@parallel-web/ai-sdk-tools",
+        "lucide-react"
+      ],
+      "registryDependencies": ["utils"],
+      "files": [
+        {
+          "path": "features/news/components/news-card.tsx",
+          "type": "registry:component",
+          "target": "features/news/components/news-card.tsx"
+        },
+        {
+          "path": "features/news/components/live-news-card.tsx",
+          "type": "registry:component",
+          "target": "features/news/components/live-news-card.tsx"
+        },
+        {
+          "path": "features/news/news-catalog.ts",
+          "type": "registry:lib",
+          "target": "features/news/news-catalog.ts"
+        },
+        {
+          "path": "features/news/news-steps.ts",
+          "type": "registry:lib",
+          "target": "features/news/news-steps.ts"
+        },
+        {
+          "path": "features/news/news-requests.ts",
+          "type": "registry:lib",
+          "target": "features/news/news-requests.ts"
+        },
+        {
+          "path": "features/news/news-queries.ts",
+          "type": "registry:lib",
+          "target": "features/news/news-queries.ts"
+        },
+        {
+          "path": "features/news/news-schema.ts",
+          "type": "registry:lib",
+          "target": "features/news/news-schema.ts"
+        },
+        {
+          "path": "features/news/news-sources.ts",
+          "type": "registry:lib",
+          "target": "features/news/news-sources.ts"
+        },
+        {
+          "path": "app/api/news/route.ts",
+          "type": "registry:page",
+          "target": "app/api/news/route.ts"
+        },
+        {
+          "path": "lib/url-host.ts",
+          "type": "registry:lib",
+          "target": "lib/url-host.ts"
+        },
+        {
+          "path": "lib/card-frame.ts",
+          "type": "registry:lib",
+          "target": "lib/card-frame.ts"
+        }
+      ],
+      "envVars": {
+        "PARALLEL_API_KEY": "",
+        "AI_GATEWAY_API_KEY": ""
+      },
+      "docs": "Turn the card on in the chat (one line in each file, see the comments in them):\n\n  features/chat/chat-catalog.ts:   NewsCard: newsCatalogEntry\n  features/chat/chat-registry.tsx: NewsCard: ({ props, loading }) => <LiveNewsCard topic={props.topic || undefined} range={props.range ?? \"week\"} streaming={loading} />\n  features/chat/chat-steps.ts:     NewsCard: newsLookup\n\nHeadlines load from /api/news (installed at app/api/news/route.ts). The route runs one Parallel web search (PARALLEL_API_KEY) and a small AI Gateway model (NEWS_MODEL, default anthropic/claude-haiku-5.5) that keeps real articles from the range and checks their dates. Only sites listed in features/news/news-sources.ts are searched and linked; edit the list to change them. Keep AI_GATEWAY_API_KEY set (same as chat)."
     }
   ]
 }

@@ -9,9 +9,13 @@ import { AreaChartCard } from "@/features/area-chart/components/area-chart-card"
 import { BarChartCard } from "@/features/bar-chart/components/bar-chart-card";
 import { CandlestickCard } from "@/features/candlestick/components/candlestick-card";
 import CodeBlockCard from "@/features/code-block/components/code-block-card";
+import ConverterCard from "@/features/converter/components/converter-card";
 import { CryptoCard } from "@/features/crypto/components/crypto-card";
+import DiffCard from "@/features/diff/components/diff-card";
+import FileTreeCard from "@/features/file-tree/components/file-tree-card";
 import { BoardingPassCard } from "@/features/flights/components/boarding-pass-card";
 import { ForecastCard } from "@/features/forecast/components/forecast-card";
+import GalleryNews from "@/features/home/components/gallery-news";
 import GalleryQuote from "@/features/home/components/gallery-quote";
 import {
   GALLERY_AREA_CHART,
@@ -20,6 +24,9 @@ import {
   GALLERY_BOARDING_PASS,
   GALLERY_CANDLESTICK,
   GALLERY_CODE,
+  GALLERY_CONVERTER,
+  GALLERY_DIFF,
+  GALLERY_FILE_TREE,
   GALLERY_FORECAST,
   GALLERY_PIE_CHART,
   GALLERY_RADAR_CHART,
@@ -45,6 +52,7 @@ const SLIDE_MS = 5000;
 
 const SLIDE_WIDTH = {
   code: "max-w-xl",
+  list: "max-w-lg",
   scoreboard: "max-w-[500px]",
   ticket: "max-w-2xl",
   tile: "max-w-md",
@@ -96,6 +104,17 @@ const SLIDES: readonly {
     width: "ticket",
   },
   {
+    card: <ConverterCard {...GALLERY_CONVERTER} />,
+    href: "/docs/converter",
+    label: "Converter",
+  },
+  {
+    card: <GalleryNews />,
+    href: "/docs/news",
+    label: "News",
+    width: "list",
+  },
+  {
     card: <CodeBlockCard {...GALLERY_CODE} />,
     href: "/docs/code-block",
     label: "Code block",
@@ -105,6 +124,18 @@ const SLIDES: readonly {
     card: <TerminalCard {...GALLERY_TERMINAL} />,
     href: "/docs/terminal",
     label: "Terminal",
+    width: "code",
+  },
+  {
+    card: <DiffCard {...GALLERY_DIFF} />,
+    href: "/docs/diff",
+    label: "Diff",
+    width: "code",
+  },
+  {
+    card: <FileTreeCard {...GALLERY_FILE_TREE} />,
+    href: "/docs/file-tree",
+    label: "File tree",
     width: "code",
   },
   {

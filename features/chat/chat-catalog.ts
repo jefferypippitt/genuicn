@@ -3,6 +3,10 @@ import { schema } from "@json-render/react/schema";
 import { candlestickCatalogEntry } from "@/features/candlestick/candlestick-catalog";
 import { codeBlockCatalogEntry } from "@/features/code-block/code-block-catalog";
 import { cardGroupCatalogEntry } from "@/features/chat/components/card-group";
+import { diffCatalogEntry } from "@/features/diff/diff-catalog";
+import { fileTreeCatalogEntry } from "@/features/file-tree/file-tree-catalog";
+import { converterCatalogEntry } from "@/features/converter/converter-catalog";
+import { newsCatalogEntry } from "@/features/news/news-catalog";
 import { cryptoCatalogEntry } from "@/features/crypto/crypto-catalog";
 import { forecastCatalogEntry } from "@/features/forecast/forecast-catalog";
 import { boardingPassCatalogEntry } from "@/features/flights/flight-catalog";
@@ -29,9 +33,13 @@ export const catalog = defineCatalog(schema, {
     CandlestickCard: candlestickCatalogEntry,
     CardGroup: cardGroupCatalogEntry,
     CodeBlockCard: codeBlockCatalogEntry,
+    ConverterCard: converterCatalogEntry,
     CryptoCard: cryptoCatalogEntry,
+    DiffCard: diffCatalogEntry,
+    FileTreeCard: fileTreeCatalogEntry,
     ForecastCard: forecastCatalogEntry,
     NbaCupCard: nbaCupCatalogEntry,
+    NewsCard: newsCatalogEntry,
     PieChartCard: pieChartCatalogEntry,
     PlayerCard: playerCatalogEntry,
     QuoteCard: quoteCatalogEntry,

@@ -1,0 +1,223 @@
+{
+  "turns": [
+    {
+      "chunks": [
+        {
+          "chunk": {
+            "type": "start",
+            "messageId": "MSik6YdXlzwMlekO"
+          },
+          "wait": 2
+        },
+        {
+          "chunk": {
+            "type": "start-step"
+          },
+          "wait": 1500
+        },
+        {
+          "chunk": {
+            "type": "custom",
+            "kind": "anthropic.message_start",
+            "providerMetadata": {
+              "anthropic": {
+                "id": "msg_011Cgivi87CHz5ixCeeho5SJ",
+                "model": "claude-haiku-5-5",
+                "usage": {
+                  "input_tokens": 11713,
+                  "cache_creation_input_tokens": 0,
+                  "cache_read_input_tokens": 0,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 0
+                  },
+                  "output_tokens": 2,
+                  "service_tier": "standard",
+                  "inference_geo": "global",
+                  "speed": "standard"
+                }
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-start",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": ""
+          },
+          "wait": 650
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": "",
+            "providerMetadata": {
+              "anthropic": {
+                "signature": "CAQS0wkKEAgTGAI4AUIIdGhpbmtpbmcSDKoOvqWzgTR9vft02xoMM6Jq/pOXY3fORzXyIjC5olXD+fpvA5pTzJwqT+iIE7yMD+HHCfdecTWz4RByh+DS7E+T4oj6ANuDrnkdQdcq8AgWe+s4L9Vmbd6kOXjLzl9N4qDPw+kG4C9OMt6sHiFAo7au9XPw0RPtQb39UCXMA/dl+2GC+gZD947+JyP+VnVvbGhrBShKY3uBP72wpRo0rQuS9vALYIud4I3/lNCRnInDTSdWuL4pfIuUaVBOqHo71txT562v8bUoMeePpRtwTag/fSyhPGz2k+8R/L+MnL2IhfnZ1JzK0iY9k5hNzuB635h9DehVq7AvftxbelT0TxcajZjeKsixJt9PYC0fIDKoes/foiSfPEib6BjYlFxnkKo3gkZiIpvFBB4mI5T7hyCBdjGp0LWDQlfmEVHtwckk3GhJbutYQun01tEkh903mO4MujcQEV1MItv0UPjTfzk3xLYYSsox0A4BbFVkraMtoiEPbSVPS4ohspZVhBKGwY/k8Jv83VP8EVZZclMq6/uUOAkQS/T/GQbUdiu+FPxSvhW7I5Aa4VeoDmPAt+I8Smg6lj5SPtf0RzQDz38ZdXI6cqHZdhKW61qjlZ+n0u1rXHY19GrA1AEv9vYFdgl+IQ2VM+3v/tVNzxKPXurqwLZJIJ1/7Qnqir5ZbUiFkj4HHs6kAkyX4tKA5h9KvHbyO++erWrwoET4JbSyYe7/piPLXKNVPvsoEd9tlkwnbE+0UXMYGi1GyFVY1SuR4ORJ6WhsbzmthGD7jLWBReId+ySUPoTki5TgPv4I7tf4vPJZzHERzA7ZkIU+ZGd0ctOPVvHAK7VlOmeDNumXQuSKy+67URrA03i+QNYQK3PYalxThRUWAf+we9h2jx6jn5VeheJcmifHQGUQXD2p5OdsO4qNaI5tP88EZHyX/38fiFAKINcQ8vDFATVdFHzh5i0fABrJloBzkE3WlCjVQsSAtETWz8NJabR6emRLvW4OQGry5i5ZTFIDJgMASYqyWTtOS9wBb9dGo6XaoclawKA3x29HSX54Pw8RNkevBhLG7tIBiKW0oI1A83PPTvK/87HYhgE85oBtfng6WSgxx/AmbRD+QCf9/5OMaP1memGMNmii3WaUgANsNnEGh/LhjuZpKqZbRjfxwfDwiZVGY3592N2i1zRV8j97Jtz2QHE8+aTxMZvt6KhAU4agiR/qeXos867Yamw0e2BxaaJDUEJLc9ETQFteB7Z6ff8fDxEJfFfkkpTkStQ6ZwEwSAFzl/7MRm2QTEqsxMMTlyscXjbxvSw9bcNqckLiOOuX4eyf1BXQicWgBrSQvB6QUoAif+7CbzIugIvzmT414nOeaS9cgTFEVeVFnL4P2KYwqzl9FVgTn7SEWDqsmVyWsEN0z/AIiuDp823jOdsOtGoG5VMuUyGhOWGU4UAr1My5Ik0pCDsuWkFuQelb9zuYQc6u16BP8d27wRSw7cWr5+26HTER4F/cdHw72P2gXg11c9S7x47jeVh1bOyb6ivkUdb2tgWTneGzn3wLKX2EVyKABRVPvJ/SuVPvs/ZeVMPj+Sw7CgZVgzETqx8mcf3Cvp78pM038xr5DOIjxXBLDz3zCXLoFBgB"
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-end",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-start",
+            "id": "1"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-end",
+            "id": "1"
+          },
+          "wait": 68
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/root",
+                "value": "starship-news"
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/starship-news",
+                "value": {
+                  "type": "NewsCard",
+                  "props": {
+                    "topic": "SpaceX Starship",
+                    "range": "week"
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 171
+        },
+        {
+          "chunk": {
+            "type": "finish-step"
+          },
+          "wait": 8
+        },
+        {
+          "chunk": {
+            "type": "finish",
+            "finishReason": "stop"
+          },
+          "wait": 0
+        }
+      ],
+      "prompt": "Any news about SpaceX Starship?"
+    }
+  ],
+  "version": 1,
+  "responsesByUrl": {
+    "/api/news?range=day&topic=SpaceX+Starship": {
+      "asOf": 1793842720381,
+      "headlines": [
+        {
+          "published": "2026-11-04",
+          "source": "scientificamerican.com",
+          "title": "Could SpaceX's retirement of Falcon 9 spark a launch crisis?",
+          "url": "https://www.scientificamerican.com/article/could-spacexs-retirement-of-falcon-9-spark-a-launch-crisis/"
+        }
+      ],
+      "range": "day",
+      "topic": "SpaceX Starship"
+    },
+    "/api/news?range=week&topic=SpaceX+Starship": {
+      "asOf": 1793842728876,
+      "headlines": [
+        {
+          "published": "2026-11-04",
+          "source": "scientificamerican.com",
+          "title": "Could SpaceX's retirement of Falcon 9 spark a launch crisis?",
+          "url": "https://www.scientificamerican.com/article/could-spacexs-retirement-of-falcon-9-spark-a-launch-crisis/"
+        },
+        {
+          "published": "2026-11-03",
+          "source": "space.com",
+          "title": "Do we know how many Starship launches SpaceX will need to get NASA astronauts to the moon? No. Will its refuelling plan be simple? Also no.",
+          "url": "https://www.space.com/space-exploration/artemis/do-we-know-how-many-starship-launches-spacex-will-need-to-get-nasa-astronauts-to-the-moon-no-will-its-refuelling-plan-be-simple-also-no"
+        },
+        {
+          "published": "2026-10-29",
+          "source": "space.com",
+          "title": "SpaceX fires up Starship upper stage ahead of landmark Flight 15 test launch",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-starship-upper-stage-ahead-of-landmark-flight-15-test-launch-video"
+        }
+      ],
+      "range": "week",
+      "topic": "SpaceX Starship"
+    },
+    "/api/news?range=month&topic=SpaceX+Starship": {
+      "asOf": 1793842746851,
+      "headlines": [
+        {
+          "published": "2026-10-29",
+          "source": "space.com",
+          "title": "SpaceX fires up Starship upper stage ahead of landmark Flight 15 test launch",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-starship-upper-stage-ahead-of-landmark-flight-15-test-launch-video"
+        },
+        {
+          "published": "2026-10-26",
+          "source": "space.com",
+          "title": "SpaceX ignites giant Super Heavy booster engines ahead of daring Starship launch",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ignites-giant-super-heavy-booster-engines-ahead-of-daring-starship-launch-video"
+        },
+        {
+          "published": "2026-10-22",
+          "source": "arstechnica.com",
+          "title": "Latest estimate for Starship launches required to support a Moon landing? 22.",
+          "url": "https://arstechnica.com/space/2026/10/latest-estimate-for-starship-launches-required-to-support-a-moon-landing-22"
+        },
+        {
+          "published": "2026-10-21",
+          "source": "arstechnica.com",
+          "title": "SpaceX to attempt Starship catch on next flight, with eye on rapid cadence increase",
+          "url": "https://arstechnica.com/space/2026/10/spacex-will-attempt-to-reach-weekly-starship-launches-by-early-2027"
+        },
+        {
+          "published": "2026-10-18",
+          "source": "nasaspaceflight.com",
+          "title": "SpaceX working through Starship Flight 15 and 16 milestones",
+          "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones"
+        }
+      ],
+      "range": "month",
+      "topic": "SpaceX Starship"
+    }
+  }
+}

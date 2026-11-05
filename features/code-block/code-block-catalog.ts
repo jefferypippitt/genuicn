@@ -2,7 +2,7 @@ import { z } from "zod";
 
 export const codeBlockCatalogEntry = {
   description:
-    "A code block: code you wrote for the user, highlighted for its language, with the file name, line numbers and a copy button. Use it whenever the reply includes code the user will read, paste or save: a function, a component, a config file, a query, a script. One block per file. Keep commands to run in a shell out of it (use the Terminal card for those). Explain the code in your sentence, not in long comments.",
+    "A code block: code you wrote for the user, highlighted for its language, with the file name, line numbers and a copy button. Use it whenever the reply includes code the user will read, paste or save: a function, a component, a config file, a query, a script. One block per file. Keep commands to run in a shell out of it (use the Terminal card for those), and when you change code the user already has, show the change in the Diff card instead. Explain the code in your sentence, not in long comments.",
   props: z.object({
     code: z
       .string()

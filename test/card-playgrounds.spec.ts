@@ -30,9 +30,31 @@ const CARD_PAGES = [
     title: "Terminal",
   },
   {
+    path: "/docs/diff",
+    prompt:
+      // eslint-disable-next-line no-template-curly-in-string -- the JavaScript the user pastes, not a template
+      "Make this async/await:\n\nfunction loadUser(id) {\n  return fetch(`/api/users/${id}`)\n    .then((res) => res.json())\n    .then((data) => data.user);\n}",
+    title: "Diff",
+  },
+  {
+    path: "/docs/file-tree",
+    prompt: "How is a Next.js App Router project laid out?",
+    title: "File tree",
+  },
+  {
     path: "/docs/flights",
     prompt: "Show my boarding pass for BA 117 on November 3, 2026.",
     title: "Flights",
+  },
+  {
+    path: "/docs/converter",
+    prompt: "How far is 5 miles in km?",
+    title: "Converter",
+  },
+  {
+    path: "/docs/news",
+    prompt: "Any news about SpaceX Starship?",
+    title: "News",
   },
   {
     path: "/docs/scoreboard",

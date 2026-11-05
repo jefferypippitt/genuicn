@@ -148,6 +148,41 @@ const CASES = [
   },
   { card: ["TerminalCard"], prompt: "how do i undo my last git commit" },
 
+  // A change to code the user already has, and how a project is laid out: the Diff and File tree cards.
+  {
+    card: ["DiffCard"],
+    prompt:
+      // eslint-disable-next-line no-template-curly-in-string -- the JavaScript the user pastes, not a template
+      "Make this async/await:\n\nfunction loadUser(id) {\n  return fetch(`/api/users/${id}`)\n    .then((res) => res.json())\n    .then((data) => data.user);\n}",
+  },
+  {
+    card: ["DiffCard"],
+    prompt:
+      "fix the bug in this python, it skips the last item\n\ndef total(items):\n    result = 0\n    for i in range(len(items) - 1):\n        result += items[i]\n    return result",
+  },
+  {
+    card: ["FileTreeCard"],
+    prompt: "How is a Next.js App Router project laid out?",
+  },
+  {
+    card: ["FileTreeCard"],
+    prompt: "what's a good folder structure for a FastAPI project",
+  },
+
+  // Conversions: the Converter card, units and currencies alike.
+  { card: ["ConverterCard"], prompt: "How far is 5 miles in km?" },
+  { card: ["ConverterCard"], prompt: "350F in C" },
+  { card: ["ConverterCard"], prompt: "how many mL in 2 cups" },
+  { card: ["ConverterCard"], prompt: "What's 100 dollars in euros?" },
+  { card: ["ConverterCard"], prompt: "usd to yen rate" },
+  { card: ["ConverterCard"], prompt: "I'm 180 cm, what's that in feet?" },
+
+  // What's happening: the News card.
+  { card: ["NewsCard"], prompt: "Any news about SpaceX Starship?" },
+  { card: ["NewsCard"], prompt: "what's going on with Nvidia lately" },
+  { card: ["NewsCard"], prompt: "What happened in AI today?", range: "day" },
+  { card: ["NewsCard"], prompt: "latest on the Federal Reserve" },
+
   // Either reading is fair.
   {
     card: ["WeatherCard", "ForecastCard"],

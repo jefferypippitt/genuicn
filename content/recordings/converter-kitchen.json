@@ -1,0 +1,188 @@
+{
+  "turns": [
+    {
+      "chunks": [
+        {
+          "chunk": {
+            "type": "start",
+            "messageId": "yaNIWfpinOlbGxPc"
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "start-step"
+          },
+          "wait": 708
+        },
+        {
+          "chunk": {
+            "type": "custom",
+            "kind": "anthropic.message_start",
+            "providerMetadata": {
+              "anthropic": {
+                "id": "msg_011CginC9UnPoo3i4yp4pY73",
+                "model": "claude-haiku-5-5",
+                "usage": {
+                  "input_tokens": 11732,
+                  "cache_creation_input_tokens": 0,
+                  "cache_read_input_tokens": 0,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 0
+                  },
+                  "output_tokens": 8,
+                  "service_tier": "standard",
+                  "inference_geo": "global",
+                  "speed": "standard"
+                }
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-start",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": ""
+          },
+          "wait": 1126
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": "",
+            "providerMetadata": {
+              "anthropic": {
+                "signature": "CAQS2AkKEAgTGAI4AUIIdGhpbmtpbmcSDK4ir0/lXS1ZGaARWRoMfgbGlk7NVjNTB/fcIjDg/sCvMFz93MGuBAIV6JrTltLKZ1L1mmlscwF64ujy/GGIowsGiHHrI7UzXjNckScq9Qhsbg07tHWxbk+EGrajeRx5to0XZnXL+gkcUA9w8pf2nwOQkdGNIg2OC/Qsh9sdJhDvpO1skcG0UEfosTgQVc+R+Lvuxt8/obGJySPwRXqoWAMqszZXEJbLcs9A939GI5mAMy70tvefd3Hfke1S9vMWngosMPdXMxDPdgSxaT8ac42KVB0sb13jLr5Rj16o7lARqvVCgxh59uvfy37NBAPZlvRMBM34Uo1rUSeIersk4uCVXKjYQeN1wfr1Uuo8lH2xb/Xcj6AhxcI9Kfag/aKNfYlBNlnFkvjUKOe2xIccG14UzDcsCR716qFZ8PW1BKxn9wwXfETH0qPSj8gzNznabe7lqCrNIvEc2KccGssv5MG8WY7pre1lZMjSaFvLohwcq9vKW+tssiwhc4Ky+P3a0Mxa2wu2rlT1Bk7afdsb0BmEfc2PWSc+l62w9VFNMgGA7J9gP15up7+l/MED1M+nUC2f6817MYXncqZtjKXAyNOB7GXsMjwy5oVMJz0hq7z9WYspQHLRSvP/JSK0YvzWQbELGInz6gyGo9YWZATq52RK5rqqWLgmFUmIbcfGhdEQGbbT8VysTLLOpRz0n8v/S/1U9jsdTCavX9X53J1zJI/3LsYKPLSh8JxWMnNL4Qk2svS22H8VR8K3Y6woeMoVQzPnag6VvqC8Ws5NuTrZQbhvcJ1s9nJsUHNXnjPtt35cXN01rL5MPNxEYMQPw3hZpbvfP+KicFmEwqOx7kOzjmn+uBaIo8wphvDY7x/MbAXUpNB90GIlD8TQ5yMSC1SfgyMNF4p5PNH3Uwpd/V5jclFighdQYBJgKeNYap+cmh1wQbkWIGnKN4Q0qDAFx+AqVynPHzLs7AmxYzueebtwp19vB+pov8cmUmEl1UVp/cqi3f84CDW/O4UMGY0pdIiNrZU8a2uv5PXflPF1hDO8iFGoZFjZ2yX7vw+giyARb/geHi4s2IQ/rg7S48KYWqouIK54/ehR7k/fnUvP454ad+roJGvYM+u+G7X45gddoq9m1WX8utDb5oX342035/apCY4/m00RhWwfXNdz6j/+OqiqsBq4QpnX4TYnhIbSnwRsENv1cvasCTsNZpx94jpHN8XQSXL94VVm4s9F2DRsWm50SPacK4preBbPQ3xQrw/oQG4efG9AoNvFbkXNxtTqvMWhKw5BXlWdHXoF81DHyQML8Leo+gsxk6nk19PKGeSwOHXhyUqu5N4SXDMPFekAaVyGNx/VnB6fmO+hiFzhYNqnRsQw0htv9jVrO02bpUA0cAKzgBwk6bELZ5zXhEABpTXY4dMmt2OG4UWmW0jt9WPrB2F56CWKhVBPBoYZjmD9c9YvaHETjGHVsrqmdUiceEB7St1EKe+a/RS4H9r3vC+eNmkjWD6dS1DxE2qnurZd0wNBQxwuExyYydwFMP/T7x5vFqJ9EawjG7J22cSiyr2a1vmF0XEDnU+J+Z47UTpBz263HSMLpewiYh4gxhwovCwTEKPAHKTMxUAv4+Y+9WDUILsrGAE="
+              }
+            }
+          },
+          "wait": 14
+        },
+        {
+          "chunk": {
+            "type": "reasoning-end",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-start",
+            "id": "1"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-end",
+            "id": "1"
+          },
+          "wait": 71
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/root",
+                "value": "group"
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/group",
+                "value": {
+                  "type": "CardGroup",
+                  "props": {},
+                  "children": ["cups", "temp"]
+                }
+              }
+            }
+          },
+          "wait": 122
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/cups",
+                "value": {
+                  "type": "ConverterCard",
+                  "props": {
+                    "amount": 2,
+                    "from": "cup",
+                    "to": "mL"
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 177
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/temp",
+                "value": {
+                  "type": "ConverterCard",
+                  "props": {
+                    "amount": 350,
+                    "from": "°F",
+                    "to": "°C"
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 161
+        },
+        {
+          "chunk": {
+            "type": "finish-step"
+          },
+          "wait": 2
+        },
+        {
+          "chunk": {
+            "type": "finish",
+            "finishReason": "stop"
+          },
+          "wait": 0
+        }
+      ],
+      "prompt": "Converting a recipe: how many mL is 2 cups, and what's 350°F in Celsius?"
+    }
+  ],
+  "version": 1,
+  "responsesByUrl": {}
+}

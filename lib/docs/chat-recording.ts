@@ -1,6 +1,9 @@
 import { DefaultChatTransport } from "ai";
 import { primeCandlestick } from "@/features/candlestick/candlestick-requests";
 import { isCandlestickRange } from "@/features/candlestick/candlestick-schema";
+import { primeExchangeRate } from "@/features/converter/converter-requests";
+import { primeNews } from "@/features/news/news-requests";
+import { isNewsRange } from "@/features/news/news-schema";
 import { primeCrypto } from "@/features/crypto/crypto-requests";
 import { CRYPTO_RANGES } from "@/features/crypto/crypto-schema";
 import { primeForecast } from "@/features/forecast/forecast-requests";
@@ -32,6 +35,8 @@ import type { PieChartData } from "@/features/pie-chart/pie-chart-schema";
 import type { RadarChartData } from "@/features/radar-chart/radar-chart-schema";
 import type { RadialChartData } from "@/features/radial-chart/radial-chart-schema";
 import type { CandlestickData } from "@/features/candlestick/candlestick-schema";
+import type { ExchangeRateData } from "@/features/converter/converter-schema";
+import type { NewsData } from "@/features/news/news-schema";
 import type { CryptoData } from "@/features/crypto/crypto-schema";
 import type { ForecastData } from "@/features/forecast/forecast-schema";
 import type { BoardingPassData } from "@/features/flights/flight-schema";
@@ -228,6 +233,8 @@ export function primeCardData({ responsesByUrl }: ChatRecording) {
     const flight = searchParams.get("flight");
     const date = searchParams.get("date");
     const symbol = searchParams.get("symbol");
+    const newsTopic = searchParams.get("topic");
+    const newsRange = searchParams.get("range");
     const cryptoRange =
       CRYPTO_RANGES.find((value) => value === searchParams.get("range")) ??
       "24h";
@@ -242,6 +249,14 @@ export function primeCardData({ responsesByUrl }: ChatRecording) {
         isCandlestickRange(candleRange) ? candleRange : "1m",
         data as CandlestickData
       );
+    } else if (pathname === "/api/exchange-rate") {
+      primeExchangeRate(data as ExchangeRateData);
+    } else if (
+      pathname === "/api/news" &&
+      newsTopic &&
+      isNewsRange(newsRange)
+    ) {
+      primeNews(newsTopic, newsRange, data as NewsData);
     } else if (pathname === "/api/crypto" && symbol) {
       primeCrypto(symbol, cryptoRange, data as CryptoData);
     } else {

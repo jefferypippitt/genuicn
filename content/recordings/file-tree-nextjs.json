@@ -1,0 +1,236 @@
+{
+  "turns": [
+    {
+      "chunks": [
+        {
+          "chunk": {
+            "type": "start",
+            "messageId": "cvCXLlIMjsrtNzII"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "start-step"
+          },
+          "wait": 835
+        },
+        {
+          "chunk": {
+            "type": "custom",
+            "kind": "anthropic.message_start",
+            "providerMetadata": {
+              "anthropic": {
+                "id": "msg_011CgijK4Q3LYm2NB1PYhYFR",
+                "model": "claude-haiku-5-5",
+                "usage": {
+                  "input_tokens": 11324,
+                  "cache_creation_input_tokens": 0,
+                  "cache_read_input_tokens": 0,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 0
+                  },
+                  "output_tokens": 6,
+                  "service_tier": "standard",
+                  "inference_geo": "global",
+                  "speed": "standard"
+                }
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-start",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": ""
+          },
+          "wait": 1500
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": "",
+            "providerMetadata": {
+              "anthropic": {
+                "signature": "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"
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-end",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-start",
+            "id": "1"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-end",
+            "id": "1"
+          },
+          "wait": 59
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/root",
+                "value": "tree"
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/tree",
+                "value": {
+                  "type": "FileTreeCard",
+                  "props": {
+                    "root": "my-app",
+                    "entries": [
+                      {
+                        "path": "app/layout.tsx",
+                        "note": "Root layout, wraps every page and must render <html> and <body>"
+                      },
+                      {
+                        "path": "app/page.tsx",
+                        "note": "Home page at /"
+                      },
+                      {
+                        "path": "app/loading.tsx",
+                        "note": "Loading UI shown while a route segment streams"
+                      },
+                      {
+                        "path": "app/error.tsx",
+                        "note": "Error boundary for the segment (client component)"
+                      },
+                      {
+                        "path": "app/global-error.tsx",
+                        "note": "Catches errors in the root layout"
+                      },
+                      {
+                        "path": "app/not-found.tsx",
+                        "note": "Rendered for 404 responses"
+                      },
+                      {
+                        "path": "app/globals.css",
+                        "note": "Global styles imported by the root layout"
+                      },
+                      {
+                        "path": "app/about/page.tsx",
+                        "note": "Serves /about"
+                      },
+                      {
+                        "path": "app/blog/page.tsx",
+                        "note": "Serves /blog"
+                      },
+                      {
+                        "path": "app/blog/[slug]/page.tsx",
+                        "note": "Dynamic segment, serves /blog/any-post"
+                      },
+                      {
+                        "path": "app/blog/_components/PostCard.tsx",
+                        "note": "Private folder, never a route"
+                      },
+                      {
+                        "path": "app/dashboard/layout.tsx",
+                        "note": "Nested layout shared by all /dashboard routes"
+                      },
+                      {
+                        "path": "app/dashboard/settings/page.tsx",
+                        "note": "Serves /dashboard/settings"
+                      },
+                      {
+                        "path": "app/(marketing)/pricing/page.tsx",
+                        "note": "Route group: (marketing) is omitted from the URL, which is /pricing"
+                      },
+                      {
+                        "path": "app/api/posts/route.ts",
+                        "note": "Route handler, serves /api/posts"
+                      },
+                      {
+                        "path": "components/",
+                        "note": "Shared React components, outside the app/ routing tree"
+                      },
+                      {
+                        "path": "lib/",
+                        "note": "Utilities, database and API clients"
+                      },
+                      {
+                        "path": "public/",
+                        "note": "Static files served from the site root, such as /logo.svg"
+                      },
+                      {
+                        "path": "proxy.ts",
+                        "note": "Runs before matched requests (was middleware.ts)"
+                      },
+                      {
+                        "path": "next.config.js",
+                        "note": "Next.js configuration"
+                      },
+                      {
+                        "path": "package.json",
+                        "note": "Dependencies and scripts"
+                      },
+                      {
+                        "path": "tsconfig.json",
+                        "note": "TypeScript settings and the @/ path alias"
+                      }
+                    ]
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 1500
+        },
+        {
+          "chunk": {
+            "type": "finish-step"
+          },
+          "wait": 5
+        },
+        {
+          "chunk": {
+            "type": "finish",
+            "finishReason": "stop"
+          },
+          "wait": 0
+        }
+      ],
+      "prompt": "How is a Next.js App Router project laid out?"
+    }
+  ],
+  "version": 1,
+  "responsesByUrl": {}
+}

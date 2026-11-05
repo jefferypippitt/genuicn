@@ -2,6 +2,42 @@ import { setTimeout } from "node:timers/promises";
 
 const QUOTE_RANGES = ["1d", "1w", "1m", "1y"];
 const CANDLESTICK_RANGES = ["1d", "1w", "1m", "6m", "1y"];
+const NEWS_RANGES = ["day", "week", "month"];
+/**
+The currencies Frankfurter has a rate for; any other side of a conversion is a unit, which needs no request.
+*/
+const CURRENCIES = new Set([
+  "AUD",
+  "BRL",
+  "CAD",
+  "CHF",
+  "CNY",
+  "CZK",
+  "DKK",
+  "EUR",
+  "GBP",
+  "HKD",
+  "HUF",
+  "IDR",
+  "ILS",
+  "INR",
+  "ISK",
+  "JPY",
+  "KRW",
+  "MXN",
+  "MYR",
+  "NOK",
+  "NZD",
+  "PHP",
+  "PLN",
+  "RON",
+  "SEK",
+  "SGD",
+  "THB",
+  "TRY",
+  "USD",
+  "ZAR",
+]);
 const CRYPTO_RANGES = ["24h", "1w", "1m", "1y", "all"];
 const AREA_CHART_RANGES = ["10y", "25y", "50y", "max"];
 const MAX_COMPARE = 6;
@@ -117,6 +153,15 @@ const CARD_URLS = {
             `/api/candlestick?${new URLSearchParams({ range, ticker })}`
         )
       : [],
+  ConverterCard: ({ from, to }) => {
+    const pair = [from, to].map((code) =>
+      typeof code === "string" ? code.trim().toUpperCase() : ""
+    );
+    const [base, quote] = pair;
+    return base !== quote && pair.every((code) => CURRENCIES.has(code))
+      ? [`/api/exchange-rate?${new URLSearchParams({ from: base, to: quote })}`]
+      : [];
+  },
   CryptoCard: ({ symbol }) =>
     typeof symbol === "string" && symbol
       ? CRYPTO_RANGES.map(
@@ -129,6 +174,14 @@ const CARD_URLS = {
   NbaCupCard: ({ group }) =>
     typeof group === "string" && group
       ? [`/api/nba-cup?group=${encodeURIComponent(group)}`]
+      : [],
+  // Every range, so the replayed card's switch works without a live search.
+  NewsCard: ({ topic }) =>
+    typeof topic === "string" && topic.trim()
+      ? NEWS_RANGES.map(
+          (range) =>
+            `/api/news?${new URLSearchParams({ range, topic: topic.trim() })}`
+        )
       : [],
   PieChartCard: ({ topic }) => topicUrls("/api/pie-chart", topic),
   PlayerCard: ({ players }) =>

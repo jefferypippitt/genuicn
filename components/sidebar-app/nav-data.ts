@@ -212,6 +212,7 @@ export const NAV_SECTIONS: NavSection[] = [
       {
         description:
           "Converts units, and currencies at the current exchange rate.",
+        href: "/docs/converter",
         label: "Converter",
       },
       {
@@ -221,6 +222,7 @@ export const NAV_SECTIONS: NavSection[] = [
       },
       {
         description: "Headlines on a topic, each with its source and time.",
+        href: "/docs/news",
         label: "News",
       },
       {
@@ -246,12 +248,15 @@ export const NAV_SECTIONS: NavSection[] = [
         label: "Terminal",
       },
       {
-        description: "A change to a file, with the lines added and removed.",
+        description:
+          "A change to one file, with the lines added and removed, the changed words marked, and unchanged code folded.",
+        href: "/docs/diff",
         label: "Diff",
       },
       {
         description:
-          "A project's folders and files, with the ones a change touches marked.",
+          "A project's folders and files, with the ones a change touches marked added, modified, renamed, or deleted.",
+        href: "/docs/file-tree",
         label: "File tree",
       },
       {

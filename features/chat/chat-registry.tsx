@@ -5,6 +5,10 @@ import { catalog } from "@/features/chat/chat-catalog";
 import { LiveCandlestickCard } from "@/features/candlestick/components/live-candlestick-card";
 import CodeBlockCard from "@/features/code-block/components/code-block-card";
 import { CardGroup } from "@/features/chat/components/card-group";
+import DiffCard from "@/features/diff/components/diff-card";
+import FileTreeCard from "@/features/file-tree/components/file-tree-card";
+import ConverterCard from "@/features/converter/components/converter-card";
+import { LiveNewsCard } from "@/features/news/components/live-news-card";
 import { LiveCryptoCard } from "@/features/crypto/components/live-crypto-card";
 import { LiveForecastCard } from "@/features/forecast/components/live-forecast-card";
 import { LiveBoardingPassCard } from "@/features/flights/components/live-boarding-pass-card";
@@ -65,10 +69,35 @@ export const { registry } = defineRegistry(catalog, {
         streaming={loading}
       />
     ),
+    ConverterCard: ({ props, loading }) => (
+      <ConverterCard
+        amount={props.amount}
+        from={props.from}
+        to={props.to}
+        streaming={loading}
+      />
+    ),
     CryptoCard: ({ props, loading }) => (
       <LiveCryptoCard
         symbol={props.symbol || undefined}
         range={props.range ?? "24h"}
+        streaming={loading}
+      />
+    ),
+    DiffCard: ({ props, loading }) => (
+      <DiffCard
+        filename={props.filename}
+        firstLine={props.firstLine}
+        language={props.language}
+        original={props.original}
+        updated={props.updated}
+        streaming={loading}
+      />
+    ),
+    FileTreeCard: ({ props, loading }) => (
+      <FileTreeCard
+        entries={props.entries}
+        root={props.root}
         streaming={loading}
       />
     ),
@@ -82,6 +111,13 @@ export const { registry } = defineRegistry(catalog, {
     ),
     NbaCupCard: ({ props, loading }) => (
       <LiveNbaCupCard group={props.group || undefined} streaming={loading} />
+    ),
+    NewsCard: ({ props, loading }) => (
+      <LiveNewsCard
+        topic={props.topic || undefined}
+        range={props.range ?? "week"}
+        streaming={loading}
+      />
     ),
     PieChartCard: ({ props, loading }) => (
       <LivePieChartCard topic={props.topic || undefined} streaming={loading} />

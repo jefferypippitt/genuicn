@@ -1,0 +1,150 @@
+{
+  "turns": [
+    {
+      "chunks": [
+        {
+          "chunk": {
+            "type": "start",
+            "messageId": "h2EtBUa0HyEXISF0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "start-step"
+          },
+          "wait": 581
+        },
+        {
+          "chunk": {
+            "type": "custom",
+            "kind": "anthropic.message_start",
+            "providerMetadata": {
+              "anthropic": {
+                "id": "msg_011CgijXbXcn59xCvBdkvrLw",
+                "model": "claude-haiku-5-5",
+                "usage": {
+                  "input_tokens": 11363,
+                  "cache_creation_input_tokens": 0,
+                  "cache_read_input_tokens": 0,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 0
+                  },
+                  "output_tokens": 7,
+                  "service_tier": "standard",
+                  "inference_geo": "global",
+                  "speed": "standard"
+                }
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-start",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": ""
+          },
+          "wait": 1028
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": "",
+            "providerMetadata": {
+              "anthropic": {
+                "signature": "CAQSigkKEAgTGAI4AUIIdGhpbmtpbmcSDEalXNAIfJbOmSSmyBoMHGiTRQo+gqxABJqPIjBiOaL+T7oDr4FX/qvM5zeJHsZCmrTG16r9zmLug+BN65uC2sI/+CoH1UdQn21o6XEqpwhAA/7PC1mREvkbXKAojIi7O/+AiYT15htMpGHM+UycLiqgi2tgkzEipOwJVp8Ge9eI/64MmyzHpWAZv+V8/KL83qittePBAQgdjem471M/1W3JaxShnUWcgUvaaTDKqrIc8DEOY5HRpTiAzqXyBVCcx5MpTZMlBcsWpE9YJFasceAizggoUSI22LmjNyZixvquE2wKZelExBy77bGPa5dZeDt+HlSiHSVMADPt8xvqwJCLjBfKlxKahl4fVGdjUm1pQkJTP2XxqXOnQWYWEbsEsRYkJO30QGMUxq6pOFhzlAik3RGMJcyVdBnkb3vx71dUilgHqpuj1Xj7CfiBe7UORxrDK2EAwpQXBxHh3luRc6AiIpBbDCQSfjxmfBlz9msXf+A2QTj7rwTGMy2KzXaWBeEj2TmKHWCAZjXC0dEq5JNcfwU8ujmN71JP96L+0YvtUC+AE5eyXKlCxaeAnRF3CafavT+pKUJlCITiDJD/TeY7gwVWlR1JmNRHN8/7Kk6j4UFX4QXcDNvVCRo6DbOV6d+bVukca/w/HqTjKRSvO7IXcTVXFKvVfNi8DDjpSpgc56cTbPMr3HmXiD0CrdQlE1lhcbct1uk7n/RzUiTg7cmmkZQ+LXxLbjPktfROWena3gM7lT0fdj9vZ7WzyeM+4asopIjeUT4mQrJE1U+MoRyRI5yUxWqsRwYfI2QBct454uHvS1EUuAaF+p9EpKKyJYffAXnN8Td+c4WHNzmmHYLfOGMLpaNHtbOsfGjzi+czXhoUmClnpm9ezPkjqMu18960mdPuLnei/3QXjhUnLjCVHh5HAemxlBAmiJWbt4joJ2rjr42lh1pTxNDWe48TEDCT5A5hprejPoZJyWuHqBQNe8WntJS6nek/FBXjKB45v2aeobHIcIWVZTRzLjRn6f5ruxJoIuoj8H0FnQTV2icjAEeBFia3TEtfAV/b8HrPk591oQ7Ef4mcyQW4jEmnUxTjryi/ThH8jDHHlyOs8F0BcFPqOe0aUH7LKLOVSWe6JaoXvYFRRVyYw44yvs9vA/U6goFImCARpAJxzStDHIdfDhYfx0K9eDfdBQGEDiEknGJpBQ6IQJW9m6YEEkgfubNAjxyyEhVPP32lsC2kqddCKDqmxgmvKsf7iuJ5mSknCvpUg0P2FI9MP7DachIOChPIBQQ6+xlXJfYOqfSp3T1kjAHeUTR7gUhWNuGPLadhP87ZJIrhTHmGyYlX+YeKRnJeWl80qX05a5s3ZvPsvlyxjzWi2if+ou5SF/0KRd5lT2w4QKJWOFzlSWbxA59vOL4Dbp1373tXKrjP2KttI25wOczxqBFQLqJ2aofLKM7csw9RYC0ql/jiFKf5Yd2sdsvKa8S1Kg5u52vm0rGXn3Kks6fz8mfYxNy70dNZjtv831TjV9fVGAE="
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-end",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-start",
+            "id": "1"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-end",
+            "id": "1"
+          },
+          "wait": 82
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/root",
+                "value": "fix"
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/fix",
+                "value": {
+                  "type": "DiffCard",
+                  "props": {
+                    "filename": "total.py",
+                    "language": "python",
+                    "firstLine": 1,
+                    "original": "def total(items):\n    result = 0\n    for i in range(len(items) - 1):\n        result += items[i]\n    return result",
+                    "updated": "def total(items):\n    result = 0\n    for i in range(len(items)):\n        result += items[i]\n    return result"
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 419
+        },
+        {
+          "chunk": {
+            "type": "finish-step"
+          },
+          "wait": 11
+        },
+        {
+          "chunk": {
+            "type": "finish",
+            "finishReason": "stop"
+          },
+          "wait": 0
+        }
+      ],
+      "prompt": "fix the bug in this python, it skips the last item\n\ndef total(items):\n    result = 0\n    for i in range(len(items) - 1):\n        result += items[i]\n    return result"
+    }
+  ],
+  "version": 1,
+  "responsesByUrl": {}
+}

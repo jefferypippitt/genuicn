@@ -2,8 +2,12 @@ import areaChartWorldPopulation from "@/features/home/snapshot/area-chart-world-
 import barChartLargestEconomies from "@/features/home/snapshot/bar-chart-largest-economies.json";
 import candlestickNvda1m from "@/features/home/snapshot/candlestick-nvda-1m.json";
 import cryptoBtcAll from "@/features/home/snapshot/crypto-btc-all.json";
+import fileTreeNextjs from "@/features/home/snapshot/file-tree-nextjs.json";
 import flightBa117 from "@/features/home/snapshot/flight-ba117.json";
 import forecastAustin from "@/features/home/snapshot/forecast-austin.json";
+import newsStarshipDay from "@/features/home/snapshot/news-starship-day.json";
+import newsStarshipMonth from "@/features/home/snapshot/news-starship-month.json";
+import newsStarshipWeek from "@/features/home/snapshot/news-starship-week.json";
 import pieChartUsElectricity from "@/features/home/snapshot/pie-chart-us-electricity.json";
 import quote1d from "@/features/home/snapshot/quote-nvda-1d.json";
 import quote1m from "@/features/home/snapshot/quote-nvda-1m.json";
@@ -17,8 +21,10 @@ import type { AreaChartData } from "@/features/area-chart/area-chart-schema";
 import type { BarChartData } from "@/features/bar-chart/bar-chart-schema";
 import type { CandlestickData } from "@/features/candlestick/candlestick-schema";
 import type { CryptoData } from "@/features/crypto/crypto-schema";
+import type { FileTreeEntry } from "@/features/file-tree/file-tree-schema";
 import type { BoardingPassData } from "@/features/flights/flight-schema";
 import type { ForecastData } from "@/features/forecast/forecast-schema";
+import type { NewsData, NewsRange } from "@/features/news/news-schema";
 import type { PieChartData } from "@/features/pie-chart/pie-chart-schema";
 import type { QuoteData, QuoteRange } from "@/features/quote/quote-schema";
 import type { RadarChartData } from "@/features/radar-chart/radar-chart-schema";
@@ -50,6 +56,24 @@ Austin's next 24 hours and next ten days, from Open-Meteo.
 export const GALLERY_FORECAST = forecastAustin as ForecastData;
 
 export const GALLERY_BOARDING_PASS = flightBa117 as BoardingPassData;
+
+/**
+Five miles in kilometers. The card converts on its own, so the slide only needs what the model wrote.
+*/
+export const GALLERY_CONVERTER = {
+  amount: 5,
+  from: "miles",
+  to: "km",
+} as const;
+
+/**
+SpaceX Starship headlines from the outlets on the news list, one search per range of the card's switch.
+*/
+export const GALLERY_NEWS: Record<NewsRange, NewsData> = {
+  day: newsStarshipDay as NewsData,
+  month: newsStarshipMonth as NewsData,
+  week: newsStarshipWeek as NewsData,
+};
 
 /**
 Bitcoin over all time, since it first traded in October 2013.
@@ -115,3 +139,30 @@ export const GALLERY_TERMINAL = {
     },
   ],
 } as const satisfies { shell: TerminalShell; steps: readonly TerminalStep[] };
+
+/**
+A promise chain rewritten with async/await. The model writes both versions, so the slide's props are written here.
+*/
+export const GALLERY_DIFF = {
+  filename: "loadUser.js",
+  firstLine: 1,
+  language: "javascript",
+  original: `function loadUser(id) {
+  return fetch(\`/api/users/\${id}\`)
+    .then((res) => res.json())
+    .then((data) => data.user);
+}`,
+  updated: `async function loadUser(id) {
+  const res = await fetch(\`/api/users/\${id}\`);
+  const data = await res.json();
+  return data.user;
+}`,
+} as const;
+
+/**
+A Next.js App Router project, with a note on what each file does.
+*/
+export const GALLERY_FILE_TREE = fileTreeNextjs as {
+  root: string;
+  entries: readonly FileTreeEntry[];
+};

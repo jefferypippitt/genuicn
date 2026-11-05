@@ -563,6 +563,67 @@ The model writes these props:
 Docs: ${origin}/docs/terminal`;
 }
 
+function diffInstallPrompt(origin: string): string {
+  return `Add the Diff card from genuicn to my Next.js app. It's a diff card (one file's change, with the lines added and removed, the changed words marked, Shiki highlighting, unchanged code folded, and a copy button for the new version) that the chat's model can show.
+
+${chatSetup(origin)}
+
+2. Install the card:
+npx shadcn@latest add ${origin}/r/diff.json
+It adds features/diff/, plus the Code block card's highlighter and language list in features/code-block/ (skip overwriting them if the Code block card is already installed). The model writes the code before and after, and the card works out the diff, so there is no API route and no API key.
+
+3. Turn the card on, one entry in each file, next to the CardGroup entry that is already there (keep it: it lets one reply show several cards):
+features/chat/chat-catalog.ts
+  import { diffCatalogEntry } from "@/features/diff/diff-catalog";
+  DiffCard: diffCatalogEntry,
+features/chat/chat-registry.tsx
+  import DiffCard from "@/features/diff/components/diff-card";
+  DiffCard: ({ props, loading }) => (
+    <DiffCard filename={props.filename} firstLine={props.firstLine} language={props.language} original={props.original} updated={props.updated} streaming={loading} />
+  ),
+The card has no thinking steps, so it needs no entry in features/chat/chat-steps.ts.
+
+4. Check it: run the dev server, open /chat and paste a short function with a request to change it, like "Make this async: function load() { return fetch('/api/user').then((r) => r.json()); }".
+
+The model writes these props:
+- filename: string, e.g. "app/page.tsx"
+- firstLine: number | null, the line in the file where original starts (null means 1)
+- language: string | null, e.g. "tsx" (null goes by the file name)
+- original: string, the code as it is now
+- updated: string, the same code after the change
+
+Docs: ${origin}/docs/diff`;
+}
+
+function fileTreeInstallPrompt(origin: string): string {
+  return `Add the File tree card from genuicn to my Next.js app. It's a file tree card (a project's folders and files as an editor's sidebar shows them, with the files a change touches marked added, modified, renamed or deleted, and a copy button for the tree as text) that the chat's model can show.
+
+${chatSetup(origin)}
+
+2. Install the card:
+npx shadcn@latest add ${origin}/r/file-tree.json
+It adds features/file-tree/. The model writes the paths and the card builds the folders, so there is no API route and no API key.
+
+3. Turn the card on, one entry in each file, next to the CardGroup entry that is already there (keep it: it lets one reply show several cards):
+features/chat/chat-catalog.ts
+  import { fileTreeCatalogEntry } from "@/features/file-tree/file-tree-catalog";
+  FileTreeCard: fileTreeCatalogEntry,
+features/chat/chat-registry.tsx
+  import FileTreeCard from "@/features/file-tree/components/file-tree-card";
+  FileTreeCard: ({ props, loading }) => (
+    <FileTreeCard entries={props.entries} root={props.root} streaming={loading} />
+  ),
+The card has no thinking steps, so it needs no entry in features/chat/chat-steps.ts.
+
+4. Check it: run the dev server, open /chat and ask "How is a Next.js App Router project laid out?". Install the Diff and Code block cards too, and a question like "Add a sign-in page to my Next.js app" gets the files it touches in a tree and the code after it.
+
+The model writes these props:
+- entries: { path: string, status: "added" | "modified" | "deleted" | "renamed" | null, note: string | null }[], one per file (a path ending in "/" is an empty folder)
+- root: string | null, the project folder's name, e.g. "my-app"
+
+Docs: ${origin}/docs/file-tree`;
+}
+
 function chatInstallPrompt(origin: string): string {
   return `Set up the genuicn chat in my Next.js app: a json-render chat where the model shows live cards (stock quotes and more) instead of plain text.
 
@@ -577,16 +638,83 @@ Its exact lines are in the Copy prompt on ${origin}/docs/quote.
 Docs: ${origin}/docs/installation`;
 }
 
+function converterInstallPrompt(origin: string): string {
+  return `Add the Converter card from genuicn to my Next.js app. It's a unit and currency converter (an amount in one unit or currency, what it is in another, fields the reader can change and a swap button, and for currencies today's rate with a 30-day trend) that the chat's model can show.
+
+${chatSetup(origin)}
+
+2. Install the card:
+npx shadcn@latest add ${origin}/r/converter.json
+It adds features/converter/ and app/api/exchange-rate/route.ts. Units (length, weight, volume and cooking measures, temperature, speed, area, data sizes, time) convert in the card with exact factors, so they need no request. Currency rates load from the route, which reads the European Central Bank's daily reference rates for 30 currencies through Frankfurter (no API key). Don't edit the API routes.
+
+3. Turn the card on, one entry in each file, next to the CardGroup entry that is already there (keep it: it lets one reply show several cards):
+features/chat/chat-catalog.ts
+  import { converterCatalogEntry } from "@/features/converter/converter-catalog";
+  ConverterCard: converterCatalogEntry,
+features/chat/chat-registry.tsx
+  import ConverterCard from "@/features/converter/components/converter-card";
+  ConverterCard: ({ props, loading }) => (
+    <ConverterCard amount={props.amount} from={props.from} to={props.to} streaming={loading} />
+  ),
+features/chat/chat-steps.ts (the reply's thinking steps for this card)
+  import { converterLookup } from "@/features/converter/converter-steps";
+  ConverterCard: converterLookup,
+
+4. Check it: run the dev server, open /chat and ask "How far is 5 miles in km?", then "What's 100 dollars in euros?" and "350°F in Celsius?".
+
+The model only writes the card's props; the card does the math and fetches the rate itself:
+- amount: number | null (null means 1)
+- from: string, a unit symbol like "mi", "lb", "°F", "cup" or a currency code like "USD"
+- to: string, written the same way
+
+Docs: ${origin}/docs/converter`;
+}
+
+function newsInstallPrompt(origin: string): string {
+  return `Add the News card from genuicn to my Next.js app. It's a live news card (the latest headlines on any topic, each with its site and when it came out, with a 24h/Week/Month switch) that the chat's model can show.
+
+${chatSetup(origin)}
+
+2. Install the card:
+npx shadcn@latest add ${origin}/r/news.json
+It adds features/news/ and app/api/news/route.ts. The route runs one Parallel web search (@parallel-web/ai-sdk-tools) for pages from the range, then a small AI Gateway model keeps the real, recent, distinct articles and checks their dates against the page text. Search and headlines are limited to the established outlets in features/news/news-sources.ts (about 100 news, business, tech, science, sports and entertainment sites, plus .gov), so the card never links to an unknown site; edit that list to add or remove sources. Add PARALLEL_API_KEY to .env.local (https://ai-sdk.dev/resources/tools/parallel) and keep AI_GATEWAY_API_KEY set; NEWS_MODEL is optional and defaults to anthropic/claude-haiku-5.5. Each lookup spends Parallel and model credits, so the route caches a topic for 10 minutes. Site icons load as plain <img> tags from www.google.com/s2/favicons: if my app sets a Content-Security-Policy, add it to img-src. Don't edit the API routes.
+
+3. Turn the card on, one entry in each file, next to the CardGroup entry that is already there (keep it: it lets one reply show several cards):
+features/chat/chat-catalog.ts
+  import { newsCatalogEntry } from "@/features/news/news-catalog";
+  NewsCard: newsCatalogEntry,
+features/chat/chat-registry.tsx
+  import { LiveNewsCard } from "@/features/news/components/live-news-card";
+  NewsCard: ({ props, loading }) => (
+    <LiveNewsCard topic={props.topic || undefined} range={props.range ?? "week"} streaming={loading} />
+  ),
+features/chat/chat-steps.ts (the reply's thinking steps for this card)
+  import { newsLookup } from "@/features/news/news-steps";
+  NewsCard: newsLookup,
+
+4. Check it: run the dev server, open /chat and ask "Any news about SpaceX Starship?", then "What happened in AI today?".
+
+The model only writes the card's props; the card fetches the headlines itself:
+- topic: string, a short search phrase, e.g. "SpaceX Starship"
+- range: "day" | "week" | "month" | null (null means the past week)
+
+Docs: ${origin}/docs/news`;
+}
+
 export const INSTALL_PROMPTS = {
   "area-chart": areaChartInstallPrompt,
   "bar-chart": barChartInstallPrompt,
   candlestick: candlestickInstallPrompt,
   chat: chatInstallPrompt,
   "code-block": codeBlockInstallPrompt,
+  converter: converterInstallPrompt,
   crypto: cryptoInstallPrompt,
+  diff: diffInstallPrompt,
+  "file-tree": fileTreeInstallPrompt,
   flights: flightsInstallPrompt,
   forecast: forecastInstallPrompt,
   "nba-cup": nbaCupInstallPrompt,
+  news: newsInstallPrompt,
   "pie-chart": pieChartInstallPrompt,
   player: playerInstallPrompt,
   quote: quoteInstallPrompt,
