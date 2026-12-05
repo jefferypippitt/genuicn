@@ -262,6 +262,7 @@ export const NAV_SECTIONS: NavSection[] = [
       {
         description:
           "An error and its stack trace, with the failing line and a likely fix.",
+        href: "/docs/stack-trace",
         label: "Stack trace",
       },
       {

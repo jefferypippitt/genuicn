@@ -624,6 +624,38 @@ The model writes these props:
 Docs: ${origin}/docs/file-tree`;
 }
 
+function stackTraceInstallPrompt(origin: string): string {
+  return `Add the Stack trace card from genuicn to my Next.js app. It's a stack trace card (an error, the line that failed with Shiki highlighting, the calls that led to it with library frames folded, a likely fix, and a copy button for the trace) that the chat's model can show.
+
+${chatSetup(origin)}
+
+2. Install the card:
+npx shadcn@latest add ${origin}/r/stack-trace.json
+It adds features/stack-trace/, plus the Code block card's highlighter and language list in features/code-block/ (skip overwriting them if the Code block or Diff card is already installed). The model reads the error the user pastes, so there is no API route and no API key.
+
+3. Turn the card on, one entry in each file, next to the CardGroup entry that is already there (keep it: it lets one reply show several cards):
+features/chat/chat-catalog.ts
+  import { stackTraceCatalogEntry } from "@/features/stack-trace/stack-trace-catalog";
+  StackTraceCard: stackTraceCatalogEntry,
+features/chat/chat-registry.tsx
+  import StackTraceCard from "@/features/stack-trace/components/stack-trace-card";
+  StackTraceCard: ({ props, loading }) => (
+    <StackTraceCard error={props.error} frames={props.frames} language={props.language} source={props.source} suggestedFix={props.suggestedFix} streaming={loading} />
+  ),
+The card has no thinking steps, so it needs no entry in features/chat/chat-steps.ts.
+
+4. Check it: run the dev server, open /chat and paste an error with its stack trace, like "Why does this crash? TypeError: Cannot read properties of undefined (reading 'map') at UserList (app/users/page.tsx:8:22)". Install the Diff card too, and the fix shows as a change to the file.
+
+The model writes these props:
+- error: string, the error's first line, e.g. "TypeError: Cannot read properties of undefined (reading 'map')"
+- frames: { file: string, function: string | null, line: number | null, column: number | null }[], in the order the trace prints them (the card shows Python's newest call first too)
+- language: string | null, e.g. "typescript" (null goes by the failing file's name)
+- source: { code: string, firstLine: number | null } | null, the lines around the failing line when the user shared that file
+- suggestedFix: string, the likely cause and fix in a sentence or two, with code in backticks
+
+Docs: ${origin}/docs/stack-trace`;
+}
+
 function chatInstallPrompt(origin: string): string {
   return `Set up the genuicn chat in my Next.js app: a json-render chat where the model shows live cards (stock quotes and more) instead of plain text.
 
@@ -721,6 +753,7 @@ export const INSTALL_PROMPTS = {
   "radar-chart": radarChartInstallPrompt,
   "radial-chart": radialChartInstallPrompt,
   scoreboard: scoreboardInstallPrompt,
+  "stack-trace": stackTraceInstallPrompt,
   standings: standingsInstallPrompt,
   terminal: terminalInstallPrompt,
   weather: weatherInstallPrompt,

@@ -1396,6 +1396,47 @@
       "docs": "Turn the card on in the chat (one line in each file, see the comments in them):\n\n  features/chat/chat-catalog.ts:   FileTreeCard: fileTreeCatalogEntry\n  features/chat/chat-registry.tsx: FileTreeCard: ({ props, loading }) => <FileTreeCard entries={props.entries} root={props.root} streaming={loading} />\n\nThe model writes the paths; the card builds the folders, so there is no API route and no API key."
     },
     {
+      "name": "stack-trace",
+      "type": "registry:block",
+      "title": "Stack trace",
+      "description": "A stack trace card for json-render chats: an error, the line that failed with Shiki highlighting, the calls that led to it with library frames folded, a likely fix, and a copy button for the trace.",
+      "dependencies": ["zod", "shiki"],
+      "registryDependencies": ["utils"],
+      "files": [
+        {
+          "path": "features/stack-trace/components/stack-trace-card.tsx",
+          "type": "registry:component",
+          "target": "features/stack-trace/components/stack-trace-card.tsx"
+        },
+        {
+          "path": "features/stack-trace/stack-trace-catalog.ts",
+          "type": "registry:lib",
+          "target": "features/stack-trace/stack-trace-catalog.ts"
+        },
+        {
+          "path": "features/stack-trace/stack-trace-schema.ts",
+          "type": "registry:lib",
+          "target": "features/stack-trace/stack-trace-schema.ts"
+        },
+        {
+          "path": "features/code-block/code-block-highlight.ts",
+          "type": "registry:lib",
+          "target": "features/code-block/code-block-highlight.ts"
+        },
+        {
+          "path": "features/code-block/code-block-schema.ts",
+          "type": "registry:lib",
+          "target": "features/code-block/code-block-schema.ts"
+        },
+        {
+          "path": "lib/card-frame.ts",
+          "type": "registry:lib",
+          "target": "lib/card-frame.ts"
+        }
+      ],
+      "docs": "Turn the card on in the chat (one line in each file, see the comments in them):\n\n  features/chat/chat-catalog.ts:   StackTraceCard: stackTraceCatalogEntry\n  features/chat/chat-registry.tsx: StackTraceCard: ({ props, loading }) => <StackTraceCard error={props.error} frames={props.frames} language={props.language} source={props.source} suggestedFix={props.suggestedFix} streaming={loading} />\n\nThe model reads the error the user pastes, so there is no API route and no API key."
+    },
+    {
       "name": "converter",
       "type": "registry:block",
       "title": "Converter",

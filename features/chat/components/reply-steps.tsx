@@ -279,6 +279,7 @@ const WRITTEN: Record<string, string> = {
   CodeBlockCard: "code",
   DiffCard: "changes",
   FileTreeCard: "file tree",
+  StackTraceCard: "stack trace",
   TerminalCard: "commands",
 };
 

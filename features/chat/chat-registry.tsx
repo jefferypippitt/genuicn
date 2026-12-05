@@ -21,6 +21,7 @@ import { LiveBarChartCard } from "@/features/bar-chart/components/live-bar-chart
 import { LivePieChartCard } from "@/features/pie-chart/components/live-pie-chart-card";
 import { LiveRadarChartCard } from "@/features/radar-chart/components/live-radar-chart-card";
 import { LiveRadialChartCard } from "@/features/radial-chart/components/live-radial-chart-card";
+import StackTraceCard from "@/features/stack-trace/components/stack-trace-card";
 import LiveStandingsCard from "@/features/standings/components/live-standings-card";
 import LiveWinProbabilityCard from "@/features/win-probability/components/live-win-probability-card";
 import TerminalCard from "@/features/terminal/components/terminal-card";
@@ -148,6 +149,16 @@ export const { registry } = defineRegistry(catalog, {
       <LiveScoreboardCard
         team={props.team || undefined}
         date={props.date}
+        streaming={loading}
+      />
+    ),
+    StackTraceCard: ({ props, loading }) => (
+      <StackTraceCard
+        error={props.error}
+        frames={props.frames}
+        language={props.language}
+        source={props.source}
+        suggestedFix={props.suggestedFix}
         streaming={loading}
       />
     ),

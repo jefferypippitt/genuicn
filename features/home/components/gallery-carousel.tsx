@@ -32,6 +32,7 @@ import {
   GALLERY_RADAR_CHART,
   GALLERY_RADIAL_CHART,
   GALLERY_SCOREBOARD,
+  GALLERY_STACK_TRACE,
   GALLERY_TERMINAL,
   GALLERY_WEATHER,
 } from "@/features/home/gallery-snapshot";
@@ -39,6 +40,7 @@ import { PieChartCard } from "@/features/pie-chart/components/pie-chart-card";
 import { RadarChartCard } from "@/features/radar-chart/components/radar-chart-card";
 import { RadialChartCard } from "@/features/radial-chart/components/radial-chart-card";
 import ScoreboardCard from "@/features/scoreboard/components/scoreboard-card";
+import StackTraceCard from "@/features/stack-trace/components/stack-trace-card";
 import TerminalCard from "@/features/terminal/components/terminal-card";
 import { WeatherCard } from "@/features/weather/components/weather-card";
 import { spring } from "@/lib/springs";
@@ -136,6 +138,12 @@ const SLIDES: readonly {
     card: <FileTreeCard {...GALLERY_FILE_TREE} />,
     href: "/docs/file-tree",
     label: "File tree",
+    width: "code",
+  },
+  {
+    card: <StackTraceCard {...GALLERY_STACK_TRACE} />,
+    href: "/docs/stack-trace",
+    label: "Stack trace",
     width: "code",
   },
   {

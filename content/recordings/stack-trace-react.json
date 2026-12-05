@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "chunks": [
+        {
+          "chunk": {
+            "type": "start",
+            "messageId": "5VKiIn9MZVL6gBuf"
+          },
+          "wait": 2
+        },
+        {
+          "chunk": {
+            "type": "start-step"
+          },
+          "wait": 836
+        },
+        {
+          "chunk": {
+            "type": "custom",
+            "kind": "anthropic.message_start",
+            "providerMetadata": {
+              "anthropic": {
+                "id": "msg_011Chg94CeCy1H9F2RyWhF4L",
+                "model": "claude-haiku-5-5",
+                "usage": {
+                  "service_tier": "standard",
+                  "input_tokens": 12174,
+                  "cache_creation_input_tokens": 0,
+                  "cache_read_input_tokens": 0,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 0
+                  },
+                  "output_tokens": 5,
+                  "inference_geo": "global",
+                  "speed": "standard"
+                }
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-start",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": ""
+          },
+          "wait": 1500
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": "",
+            "providerMetadata": {
+              "anthropic": {
+                "signature": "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"
+              }
+            }
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "reasoning-end",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-start",
+            "id": "1"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-end",
+            "id": "1"
+          },
+          "wait": 82
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/root",
+                "value": "answer"
+              }
+            }
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/answer",
+                "value": {
+                  "type": "CardGroup",
+                  "props": {},
+                  "children": ["trace", "fix"]
+                }
+              }
+            }
+          },
+          "wait": 119
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/trace",
+                "value": {
+                  "type": "StackTraceCard",
+                  "props": {
+                    "error": "TypeError: Cannot read properties of undefined (reading 'map')",
+                    "frames": [
+                      {
+                        "file": "app/users/user-list.tsx",
+                        "line": 6,
+                        "column": 14,
+                        "function": "UserList"
+                      },
+                      {
+                        "file": "node_modules/react-dom/cjs/react-dom-client.development.js",
+                        "line": 5652,
+                        "column": 22,
+                        "function": "renderWithHooks"
+                      },
+                      {
+                        "file": "node_modules/react-dom/cjs/react-dom-client.development.js",
+                        "line": 10476,
+                        "column": 18,
+                        "function": "beginWork"
+                      },
+                      {
+                        "file": "app/users/page.tsx",
+                        "line": 14,
+                        "column": 10,
+                        "function": "UsersPage"
+                      }
+                    ],
+                    "language": "tsx",
+                    "source": {
+                      "code": "type User = { id: string; name: string };\n\nexport function UserList({ users }: { users?: User[] }) {\n  return (\n    <ul>\n      {users.map((user) => (\n        <li key={user.id}>{user.name}</li>\n      ))}\n    </ul>\n  );\n}",
+                      "firstLine": 1
+                    },
+                    "suggestedFix": "The users prop is optional (users?: User[]), so it can be undefined when the parent doesn't pass it. Calling .map on undefined throws. Give users a default of an empty array in the destructuring, and make sure the page passes an array when it has data."
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 1351
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/fix",
+                "value": {
+                  "type": "DiffCard",
+                  "props": {
+                    "filename": "app/users/user-list.tsx",
+                    "firstLine": 1,
+                    "language": "tsx",
+                    "original": "export function UserList({ users }: { users?: User[] }) {\n  return (\n    <ul>\n      {users.map((user) => (\n        <li key={user.id}>{user.name}</li>\n      ))}\n    </ul>\n  );\n}",
+                    "updated": "export function UserList({ users = [] }: { users?: User[] }) {\n  return (\n    <ul>\n      {users.map((user) => (\n        <li key={user.id}>{user.name}</li>\n      ))}\n    </ul>\n  );\n}"
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 706
+        },
+        {
+          "chunk": {
+            "type": "finish-step"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "finish",
+            "finishReason": "stop"
+          },
+          "wait": 0
+        }
+      ],
+      "prompt": "Why does this crash?\\n\\nTypeError: Cannot read properties of undefined (reading 'map')\\n    at UserList (app/users/user-list.tsx:6:14)\\n    at renderWithHooks (node_modules/react-dom/cjs/react-dom-client.development.js:5652:22)\\n    at beginWork (node_modules/react-dom/cjs/react-dom-client.development.js:10476:18)\\n    at UsersPage (app/users/page.tsx:14:10)\\n\\napp/users/user-list.tsx:\\ntype User = { id: string; name: string };\\n\\nexport function UserList({ users }: { users?: User[] }) {\\n  return (\\n    <ul>\\n      {users.map((user) => (\\n        <li key={user.id}>{user.name}</li>\\n      ))}\\n    </ul>\\n  );\\n}"
+    }
+  ],
+  "version": 1,
+  "responsesByUrl": {}
+}

@@ -7,7 +7,7 @@ These cards are ready to install:
 - **Finance:** Quote, Candlestick, and Crypto.
 - **Sports:** Scoreboard, Standings, NBA Cup, Player, and Win probability.
 - **Everyday and travel:** Weather, Forecast, Flights, Converter, and News.
-- **Code:** Code block, Terminal, Diff, and File tree.
+- **Code:** Code block, Terminal, Diff, File tree, and Stack trace.
 - **Charts:** Area, Bar, Pie, Radar, and Radial.
 
 The other cards in the docs sidebar are planned. To add the chat and cards to your own Next.js app, follow the Installation page at `/docs/installation`.

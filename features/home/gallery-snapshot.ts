@@ -166,3 +166,51 @@ export const GALLERY_FILE_TREE = fileTreeNextjs as {
   root: string;
   entries: readonly FileTreeEntry[];
 };
+
+/**
+A React list that maps over a prop that can be undefined. The model reads the pasted error, so the slide's props are written here.
+*/
+export const GALLERY_STACK_TRACE = {
+  error: "TypeError: Cannot read properties of undefined (reading 'map')",
+  frames: [
+    {
+      column: 14,
+      file: "app/users/user-list.tsx",
+      function: "UserList",
+      line: 6,
+    },
+    {
+      column: 22,
+      file: "node_modules/react-dom/cjs/react-dom-client.development.js",
+      function: "renderWithHooks",
+      line: 5652,
+    },
+    {
+      column: 18,
+      file: "node_modules/react-dom/cjs/react-dom-client.development.js",
+      function: "beginWork",
+      line: 10_476,
+    },
+    {
+      column: 10,
+      file: "app/users/page.tsx",
+      function: "UsersPage",
+      line: 14,
+    },
+  ],
+  language: "tsx",
+  source: {
+    // Joined lines rather than a template literal: the JSX braces read as misplaced interpolation to the linter.
+    code: [
+      "export function UserList({ users }: { users?: User[] }) {",
+      "  return (",
+      "    <ul>",
+      "      {users.map((user) => (",
+      "        <li key={user.id}>{user.name}</li>",
+      "      ))}",
+    ].join("\n"),
+    firstLine: 3,
+  },
+  suggestedFix:
+    "`users` is optional, so it is undefined when the page renders before the data loads. Default it to an empty array: `{ users = [] }`.",
+} as const;

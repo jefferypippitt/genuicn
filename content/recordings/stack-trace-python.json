@@ -1,0 +1,160 @@
+{
+  "turns": [
+    {
+      "chunks": [
+        {
+          "chunk": {
+            "type": "start",
+            "messageId": "LVGuDCDSpbuuhtur"
+          },
+          "wait": 2
+        },
+        {
+          "chunk": {
+            "type": "start-step"
+          },
+          "wait": 668
+        },
+        {
+          "chunk": {
+            "type": "custom",
+            "kind": "anthropic.message_start",
+            "providerMetadata": {
+              "anthropic": {
+                "id": "msg_011Chg99P3fyuyCgWA6XM5Wn",
+                "model": "claude-haiku-5-5",
+                "usage": {
+                  "service_tier": "standard",
+                  "input_tokens": 12005,
+                  "cache_creation_input_tokens": 0,
+                  "cache_read_input_tokens": 0,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 0
+                  },
+                  "output_tokens": 8,
+                  "inference_geo": "global",
+                  "speed": "standard"
+                }
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-start",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": ""
+          },
+          "wait": 980
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": "",
+            "providerMetadata": {
+              "anthropic": {
+                "signature": "CAQSyQkKEAgUGAI4AUIIdGhpbmtpbmcSDAcYe4HOJwJqcDgtshoMPeW7WJC80NSAZ3VUIjBPBqwY11KP5N5lqvF/EhGmlSXjOsxH/PJeWbScz/ZO7XBVfURL99NqYZSa17zhz3gq5ggj9DPmy5W5ehrdNH7KXOIyCT+h8+3xQ6nsec/5HPTRKkObqH6mKqhNQSHqshkjfzwhFQhD55SLd8sfBhzpsTpgE0xw/itHXeqkkvAenmM3pHkZMo2mAPzsXj95sJD6yQQLK8YNTJT5SHKae5YtNmpWai2NGdh45jmDLgkLvxMrfLKZOrZnSLuTsJUGI/8x5IZ5B/4z9Yd8hzdnArPvOGYE2uIaNxT0L2xtOI9sQXOLFtuAtR1WDV4IKr3OTjdNin2Il8nfdnVwN44003hChDTLixhvtgFP3dIHHQ/BX5ceVucR4KIlkm04J3tVKHoAmplNKaJc8OfHtFg8T1GdygdsYhsPRq5J0TJqlf7JlX/2Azp8O6/2rsT0Czzk5E+D0GPoJtDUNB20xvSroBNKaolC24v9JE3QxEmP/XsYcWHdUeP4W1qWuk3j8MmHBvKZxKTpmdGzrSTtW87mIFjfAVUnfuQsaM1JxBhOZkYYLdPnRILWgZZaSw/PqIb588igui3gmHSVVee14g6eLQVdBHQ6CBGHIFphx7LzkaIq+o6lLb6nkrd1U4UGKdiRmpu8rl9gW4GBHaxua/EeM7rmCTAAahgp0TqpbOcXuNfzEm78h2acNVHSMGUD5bM8v+1XmtQvH8BcDVCRsIlZuxz4x5Q9gTiBJ88wcOX9tfpXIW3ej69rgmDQ5lxUvWQPXG/PYPV2PivHXSgMuFGlHVArze+lz3q7/2idROlLBr04arGAtHNcB/f37CIpIHgoR8A5IMa/UDiJIq07JTH/4knrs6VMhr50g95wKgUj9SdWD8C32vPwbIU7heiOjIHN6GvN4oB74t/ZrNvOB1HNqyZa0BThDblfa8SJBGrIrS9AHtqEo5r+Iq2cyC7FC59MKTMWPAihXApijqL2LmjSfB+/wZaTLbjDpBgXPb/5a9TM8bPt73UlAkdYKk1aSoy1wkq4Tn3V/mepINCllYvGBTAJUst/6dTCXxc73pWhpocaT/ShSKbOZgawjf1o8GypU+NV1BnYy2zNu9ZUMaIzvox5u3UBBQSKjFeqBz/TpztH1QC9OZsGC/nXTxMIrIgDvqu6YpSwT6rf90Hz5+my5EDbUSeJJMJKqfLQE3fJMHuFg73XperLhYwn14fwo7hIIiXNLWcOlH0hN17OfCc6AFltYce0QzUqvSiAnG2jCV211ln82LXwNTl3aQ8P6z2HIHEYidap3pjN4feicoFtadGry9UbfvstkkebS/0qatDR1hAxpAog5l7xwsrFen49lG2bt9n6HFZqHRUK4OF0vQuW7V6qRFVfiyJ0OysV4sYRq2p/Eo9ah/06cCiVz9mRT//UUGiVD06eA9aALbrnvaANKPyZrRiA0qcaU+Rxl9ZoJlcbKNKbWTQ6Ob+o8NywMcgwRmKMwx+oS0/ublYA94eo22NpQn+OBo8VrE9uABmOjt40qennw4LpSy3aGTpYUZKOPoAWZw4LRj+f3DR3YTHWHW/kr8mjNjINGAE="
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-end",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-start",
+            "id": "1"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-end",
+            "id": "1"
+          },
+          "wait": 49
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/root",
+                "value": "trace"
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/trace",
+                "value": {
+                  "type": "StackTraceCard",
+                  "props": {
+                    "error": "KeyError: 'amount'",
+                    "language": "python",
+                    "frames": [
+                      {
+                        "file": "/home/dev/shop/main.py",
+                        "line": 18,
+                        "function": "<module>"
+                      },
+                      {
+                        "file": "/home/dev/shop/reports.py",
+                        "line": 7,
+                        "function": "build_report"
+                      }
+                    ],
+                    "suggestedFix": "At least one order dict has no \"amount\" key, so order[\"amount\"] raises KeyError. Check where orders are loaded or created and find the record that lacks the field. If missing amounts are expected, use order.get(\"amount\", 0) in build_report, or fix the data source so every order includes an amount."
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 836
+        },
+        {
+          "chunk": {
+            "type": "finish-step"
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "finish",
+            "finishReason": "stop"
+          },
+          "wait": 2
+        }
+      ],
+      "prompt": "Getting this when I run my report script:\\n\\nTraceback (most recent call last):\\n  File \"/home/dev/shop/main.py\", line 18, in <module>\\n    report = build_report(orders)\\n  File \"/home/dev/shop/reports.py\", line 7, in build_report\\n    total += order[\"amount\"]\\nKeyError: 'amount'"
+    }
+  ],
+  "version": 1,
+  "responsesByUrl": {}
+}

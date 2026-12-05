@@ -19,6 +19,7 @@ import { barChartCatalogEntry } from "@/features/bar-chart/bar-chart-catalog";
 import { pieChartCatalogEntry } from "@/features/pie-chart/pie-chart-catalog";
 import { radarChartCatalogEntry } from "@/features/radar-chart/radar-chart-catalog";
 import { radialChartCatalogEntry } from "@/features/radial-chart/radial-chart-catalog";
+import { stackTraceCatalogEntry } from "@/features/stack-trace/stack-trace-catalog";
 import { standingsCatalogEntry } from "@/features/standings/standings-catalog";
 import { winProbabilityCatalogEntry } from "@/features/win-probability/win-probability-catalog";
 import { terminalCatalogEntry } from "@/features/terminal/terminal-catalog";
@@ -46,6 +47,7 @@ export const catalog = defineCatalog(schema, {
     RadarChartCard: radarChartCatalogEntry,
     RadialChartCard: radialChartCatalogEntry,
     ScoreboardCard: scoreboardCatalogEntry,
+    StackTraceCard: stackTraceCatalogEntry,
     StandingsCard: standingsCatalogEntry,
     TerminalCard: terminalCatalogEntry,
     WeatherCard: weatherCatalogEntry,

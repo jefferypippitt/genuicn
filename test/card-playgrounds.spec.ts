@@ -42,6 +42,12 @@ const CARD_PAGES = [
     title: "File tree",
   },
   {
+    path: "/docs/stack-trace",
+    prompt:
+      "Why does this crash?\n\nTypeError: Cannot read properties of undefined (reading 'map')\n    at UserList (app/users/user-list.tsx:6:14)\n    at renderWithHooks (node_modules/react-dom/cjs/react-dom-client.development.js:5652:22)\n    at beginWork (node_modules/react-dom/cjs/react-dom-client.development.js:10476:18)\n    at UsersPage (app/users/page.tsx:14:10)\n\napp/users/user-list.tsx:\ntype User = { id: string; name: string };\n\nexport function UserList({ users }: { users?: User[] }) {\n  return (\n    <ul>\n      {users.map((user) => (\n        <li key={user.id}>{user.name}</li>\n      ))}\n    </ul>\n  );\n}",
+    title: "Stack trace",
+  },
+  {
     path: "/docs/flights",
     prompt: "Show my boarding pass for BA 117 on November 3, 2026.",
     title: "Flights",
