@@ -4,6 +4,7 @@ import { isCandlestickRange } from "@/features/candlestick/candlestick-schema";
 import { primeExchangeRate } from "@/features/converter/converter-requests";
 import { primeNews } from "@/features/news/news-requests";
 import { isNewsRange } from "@/features/news/news-schema";
+import { primeNflScoreboard } from "@/features/nfl-scoreboard/nfl-scoreboard-requests";
 import { primeCrypto } from "@/features/crypto/crypto-requests";
 import { CRYPTO_RANGES } from "@/features/crypto/crypto-schema";
 import { primeForecast } from "@/features/forecast/forecast-requests";
@@ -37,6 +38,7 @@ import type { RadialChartData } from "@/features/radial-chart/radial-chart-schem
 import type { CandlestickData } from "@/features/candlestick/candlestick-schema";
 import type { ExchangeRateData } from "@/features/converter/converter-schema";
 import type { NewsData } from "@/features/news/news-schema";
+import type { NflScoreboardData } from "@/features/nfl-scoreboard/nfl-scoreboard-schema";
 import type { CryptoData } from "@/features/crypto/crypto-schema";
 import type { ForecastData } from "@/features/forecast/forecast-schema";
 import type { BoardingPassData } from "@/features/flights/flight-schema";
@@ -213,6 +215,32 @@ function didPrimePlace(
   return false;
 }
 
+function didPrimeNflData(
+  pathname: string,
+  parameters: URLSearchParams,
+  data: unknown
+): boolean {
+  const team = parameters.get("team");
+  if (pathname === "/api/nfl-scoreboard" && team) {
+    primeNflScoreboard(
+      { date: parameters.get("date"), team },
+      data as NflScoreboardData
+    );
+    return true;
+  }
+  return false;
+}
+
+function primeSportsData(
+  pathname: string,
+  parameters: URLSearchParams,
+  data: unknown
+) {
+  if (!didPrimeNflData(pathname, parameters, data)) {
+    primeNbaData(pathname, parameters, data);
+  }
+}
+
 export function primeCardData({ responsesByUrl }: ChatRecording) {
   if (!responsesByUrl) {
     return;
@@ -260,7 +288,7 @@ export function primeCardData({ responsesByUrl }: ChatRecording) {
     } else if (pathname === "/api/crypto" && symbol) {
       primeCrypto(symbol, cryptoRange, data as CryptoData);
     } else {
-      primeNbaData(pathname, searchParams, data);
+      primeSportsData(pathname, searchParams, data);
     }
   }
 }

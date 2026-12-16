@@ -28,6 +28,7 @@ import {
   GALLERY_DIFF,
   GALLERY_FILE_TREE,
   GALLERY_FORECAST,
+  GALLERY_NFL_SCOREBOARD,
   GALLERY_PIE_CHART,
   GALLERY_RADAR_CHART,
   GALLERY_RADIAL_CHART,
@@ -36,6 +37,7 @@ import {
   GALLERY_TERMINAL,
   GALLERY_WEATHER,
 } from "@/features/home/gallery-snapshot";
+import NflScoreboardCard from "@/features/nfl-scoreboard/components/nfl-scoreboard-card";
 import { PieChartCard } from "@/features/pie-chart/components/pie-chart-card";
 import { RadarChartCard } from "@/features/radar-chart/components/radar-chart-card";
 import { RadialChartCard } from "@/features/radial-chart/components/radial-chart-card";
@@ -87,6 +89,12 @@ const SLIDES: readonly {
     card: <ScoreboardCard state="ready" data={GALLERY_SCOREBOARD} />,
     href: "/docs/scoreboard",
     label: "NBA scoreboard",
+    width: "scoreboard",
+  },
+  {
+    card: <NflScoreboardCard state="ready" data={GALLERY_NFL_SCOREBOARD} />,
+    href: "/docs/nfl-scoreboard",
+    label: "NFL scoreboard",
     width: "scoreboard",
   },
   {

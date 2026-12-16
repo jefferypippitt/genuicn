@@ -183,6 +183,18 @@ const CASES = [
   { card: ["NewsCard"], prompt: "What happened in AI today?", range: "day" },
   { card: ["NewsCard"], prompt: "latest on the Federal Reserve" },
 
+  // NFL vs NBA scoreboards: each league stays on its own card.
+  { card: ["NflScoreboardCard"], prompt: "What's the Chiefs score?" },
+  {
+    card: ["NflScoreboardCard"],
+    prompt: "How did the Cowboys do last Sunday?",
+  },
+  {
+    card: ["NflScoreboardCard"],
+    prompt: "When do the Ravens play next?",
+  },
+  { card: ["ScoreboardCard"], prompt: "What's the Lakers score?" },
+
   // Either reading is fair.
   {
     card: ["WeatherCard", "ForecastCard"],

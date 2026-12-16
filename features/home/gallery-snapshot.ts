@@ -8,6 +8,7 @@ import forecastAustin from "@/features/home/snapshot/forecast-austin.json";
 import newsStarshipDay from "@/features/home/snapshot/news-starship-day.json";
 import newsStarshipMonth from "@/features/home/snapshot/news-starship-month.json";
 import newsStarshipWeek from "@/features/home/snapshot/news-starship-week.json";
+import nflScoreboardSuperBowl from "@/features/home/snapshot/nfl-scoreboard-super-bowl.json";
 import pieChartUsElectricity from "@/features/home/snapshot/pie-chart-us-electricity.json";
 import quote1d from "@/features/home/snapshot/quote-nvda-1d.json";
 import quote1m from "@/features/home/snapshot/quote-nvda-1m.json";
@@ -25,6 +26,7 @@ import type { FileTreeEntry } from "@/features/file-tree/file-tree-schema";
 import type { BoardingPassData } from "@/features/flights/flight-schema";
 import type { ForecastData } from "@/features/forecast/forecast-schema";
 import type { NewsData, NewsRange } from "@/features/news/news-schema";
+import type { NflScoreboardData } from "@/features/nfl-scoreboard/nfl-scoreboard-schema";
 import type { PieChartData } from "@/features/pie-chart/pie-chart-schema";
 import type { QuoteData, QuoteRange } from "@/features/quote/quote-schema";
 import type { RadarChartData } from "@/features/radar-chart/radar-chart-schema";
@@ -81,6 +83,9 @@ Bitcoin over all time, since it first traded in October 2013.
 export const GALLERY_BITCOIN = cryptoBtcAll as CryptoData;
 
 export const GALLERY_SCOREBOARD = scoreboardFinalsGame5 as ScoreboardData;
+
+export const GALLERY_NFL_SCOREBOARD =
+  nflScoreboardSuperBowl as NflScoreboardData;
 
 /**
 World population every year since 1960, from the World Bank.

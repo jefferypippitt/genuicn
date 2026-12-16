@@ -1,0 +1,32 @@
+{
+  "asOf": 1797460883772,
+  "away": {
+    "abbreviation": "KC",
+    "isWinner": false,
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/kc.png",
+    "name": "Kansas City Chiefs",
+    "periods": [3, 3, 14, 0],
+    "record": "9-4",
+    "score": 20,
+    "shortName": "Chiefs"
+  },
+  "broadcast": "Fox",
+  "home": {
+    "abbreviation": "CIN",
+    "isWinner": true,
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/cin.png",
+    "name": "Cincinnati Bengals",
+    "periods": [3, 10, 7, 10],
+    "record": "9-4",
+    "score": 30,
+    "shortName": "Bengals"
+  },
+  "series": null,
+  "stage": null,
+  "startsAt": 1797184800000,
+  "state": "post",
+  "status": "Final",
+  "venue": "Paycor Stadium"
+}

@@ -9,6 +9,7 @@ import DiffCard from "@/features/diff/components/diff-card";
 import FileTreeCard from "@/features/file-tree/components/file-tree-card";
 import ConverterCard from "@/features/converter/components/converter-card";
 import { LiveNewsCard } from "@/features/news/components/live-news-card";
+import LiveNflScoreboardCard from "@/features/nfl-scoreboard/components/live-nfl-scoreboard-card";
 import { LiveCryptoCard } from "@/features/crypto/components/live-crypto-card";
 import { LiveForecastCard } from "@/features/forecast/components/live-forecast-card";
 import { LiveBoardingPassCard } from "@/features/flights/components/live-boarding-pass-card";
@@ -117,6 +118,13 @@ export const { registry } = defineRegistry(catalog, {
       <LiveNewsCard
         topic={props.topic || undefined}
         range={props.range ?? "week"}
+        streaming={loading}
+      />
+    ),
+    NflScoreboardCard: ({ props, loading }) => (
+      <LiveNflScoreboardCard
+        team={props.team || undefined}
+        date={props.date}
         streaming={loading}
       />
     ),

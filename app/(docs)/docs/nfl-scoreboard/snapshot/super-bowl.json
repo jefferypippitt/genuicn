@@ -1,0 +1,40 @@
+{
+  "asOf": 1797460883912,
+  "away": {
+    "abbreviation": "SEA",
+    "isWinner": true,
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/sea.png",
+    "name": "Seattle Seahawks",
+    "periods": [3, 6, 3, 17],
+    "record": "14-3",
+    "score": 29,
+    "shortName": "Seahawks"
+  },
+  "broadcast": "NBC/Peacock",
+  "home": {
+    "abbreviation": "NE",
+    "isWinner": false,
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+    "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/ne.png",
+    "name": "New England Patriots",
+    "periods": [0, 0, 0, 13],
+    "record": "14-3",
+    "score": 13,
+    "shortName": "Patriots"
+  },
+  "series": {
+    "awayWins": 1,
+    "game": null,
+    "homeWins": 0,
+    "isComplete": true,
+    "isFinals": true,
+    "length": 1,
+    "summary": "Super Bowl LX"
+  },
+  "stage": "Super Bowl LX",
+  "startsAt": 1770593400000,
+  "state": "post",
+  "status": "Final",
+  "venue": "Levi's Stadium"
+}

@@ -1,0 +1,180 @@
+{
+  "turns": [
+    {
+      "chunks": [
+        {
+          "chunk": {
+            "type": "start",
+            "messageId": "MNrdirOZnHFlDMhA"
+          },
+          "wait": 19
+        },
+        {
+          "chunk": {
+            "type": "start-step"
+          },
+          "wait": 926
+        },
+        {
+          "chunk": {
+            "type": "custom",
+            "kind": "anthropic.message_start",
+            "providerMetadata": {
+              "anthropic": {
+                "id": "msg_011Ci6DD8g9Xhq7etcTB7x9h",
+                "model": "claude-haiku-5-5",
+                "usage": {
+                  "service_tier": "standard",
+                  "input_tokens": 12157,
+                  "cache_creation_input_tokens": 0,
+                  "cache_read_input_tokens": 0,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 0
+                  },
+                  "output_tokens": 2,
+                  "inference_geo": "global",
+                  "speed": "standard"
+                }
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-start",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": ""
+          },
+          "wait": 579
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": "",
+            "providerMetadata": {
+              "anthropic": {
+                "signature": "CAQSmwgKEAgkGAI4AUIIdGhpbmtpbmcSDEose8xnpGyT51QSFhoMWf+Wx3basVqxWs41IjBxyCiwMBJtDciWN0MZZIagT9vhRbUbHyr5JbwKSQ3oc5FereR/VXme6bfGo9gM2LgquAeqeQ5d72ZGRyjVmfCRBS1Kn1aVepG+Hsriym1Rx5MpsIACQipPnNeTg0Fg4VdAKu8Fd9D6AKImP5eAKgQSa6fXiWLs2z0BdEsVRkBYB3rhl36kGFNL28oJsa75pv6CF+LpbLAwyW1ye6uYHe9AeVTpGLdRGvO7zc7A/JMdeCllDuwEZ/pItarv7fIZT5xZHOhKZkqqPS/7WZYIedVEo610Opd7T27/5/PUZ9GLQ3NUW+tOp3ksVq+QxRMNSrFkdda89hoE4f/rRDl1R7vIun3AlyH1XfTj6PvgoUE3qfMolT1BPJmxtaXcB5I8oG6US1HQ9IAFgU6/3IDnry27T/azk2OFUnFPAfPjY7qasXsFy6+G5km0yiICv2rqI52cZ/bkgehRs9S5Pa873yTcSOFsAygEv9bzcnFPqeCrVSwkE+OaqiVvXztTVKPvgXxxi6BZ4zmuacy0dZIDUu56gcGnWXYsQDN4dy+bGzoj8/6BnaHpc2+uV/BMkwyuBb3Oc/5wQffdOSxP3G9sCblYuP72sQjkbUsEFMbpUnE0nlv0uiX+Jz4G53p/v8S5dIh07oIDWnldk+K+2rujy7yv2NulruWRV7lpr+qh62fgVsKZEy8f5HNht2zSPgqxD8Dnf0+IPj2IL79lWhZaE0y2koO1hNlz+jS5ocx6GJIi0rmAsSGwgOQK1395qCuoA5GWgY6GzLaNkHBOQYqMwXl6eqXAX9GBckL1yuULNorncO7c3AHJ0v/KBhVqaZ4UGoN3mFEDL7IOWQpBn2tMFyQOxb4kMG4A0Ldq/QMuDtg/+T7f0vWsHH3PqYPyvbU1PBy6zi4RbWn+75g5hu3OFBgi8aGeALcbuRweJ6GJv7Mmagn0nmIXYTPqprg1l06a6XSDCk1s9QRzTadcqXYxa8+fhac8su6jTFjwxiNlnGl7vrusElMDdQ8X5p6iyaxzbf0hZbzl2jjWEdj6MzXwuMuswIWFRDT8itE6Gm8BYEotFn3NamcqKTru9aKLSQ3omji8a/iLrvv5f6NXgBhSqRB+SRGZN78lg2RjARb4jGc7MV2jho6WnKxIJVZw0WEY7M6qA+GED6sAuWLc0SLM+upwb0mynklWGgteVGoUXT/Q8Nug6bAdZjIml5ennmloMWCn1TcVZE+eHannfeOsA03rMqaTL0jPv4sYTVGtJvjonzIsUPhgZ9d4K8TOER57mTEgHVbR4Wx5jWisNh/MJigWn2pDb2e+YmehYnQGZiD2o4rcpWA5hhQ0uC0qGAE="
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-end",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-start",
+            "id": "1"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-end",
+            "id": "1"
+          },
+          "wait": 61
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/root",
+                "value": "scoreboard"
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/scoreboard",
+                "value": {
+                  "type": "NflScoreboardCard",
+                  "props": {
+                    "team": "Kansas City Chiefs",
+                    "date": "2026-12-13"
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 187
+        },
+        {
+          "chunk": {
+            "type": "finish-step"
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "finish",
+            "finishReason": "stop"
+          },
+          "wait": 1
+        }
+      ],
+      "prompt": "What was the Chiefs score on December 13?"
+    }
+  ],
+  "version": 1,
+  "responsesByUrl": {
+    "/api/nfl-scoreboard?team=Kansas+City+Chiefs&date=2026-12-13": {
+      "asOf": 1797460914104,
+      "away": {
+        "abbreviation": "KC",
+        "isWinner": false,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+        "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/kc.png",
+        "name": "Kansas City Chiefs",
+        "periods": [3, 3, 14, 0],
+        "record": "9-4",
+        "score": 20,
+        "shortName": "Chiefs"
+      },
+      "broadcast": "Fox",
+      "home": {
+        "abbreviation": "CIN",
+        "isWinner": true,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+        "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/cin.png",
+        "name": "Cincinnati Bengals",
+        "periods": [3, 10, 7, 10],
+        "record": "9-4",
+        "score": 30,
+        "shortName": "Bengals"
+      },
+      "series": null,
+      "stage": null,
+      "startsAt": 1797184800000,
+      "state": "post",
+      "status": "Final",
+      "venue": "Paycor Stadium"
+    }
+  }
+}

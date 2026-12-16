@@ -1,0 +1,180 @@
+{
+  "turns": [
+    {
+      "chunks": [
+        {
+          "chunk": {
+            "type": "start",
+            "messageId": "95R9FluwJQMdfHaX"
+          },
+          "wait": 4
+        },
+        {
+          "chunk": {
+            "type": "start-step"
+          },
+          "wait": 1039
+        },
+        {
+          "chunk": {
+            "type": "custom",
+            "kind": "anthropic.message_start",
+            "providerMetadata": {
+              "anthropic": {
+                "id": "msg_011Ci6DD8wmiaNdRPyrqD8T3",
+                "model": "claude-haiku-5-5",
+                "usage": {
+                  "service_tier": "standard",
+                  "input_tokens": 12153,
+                  "cache_creation_input_tokens": 0,
+                  "cache_read_input_tokens": 0,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 0
+                  },
+                  "output_tokens": 2,
+                  "inference_geo": "global",
+                  "speed": "standard"
+                }
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-start",
+            "id": "0"
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": ""
+          },
+          "wait": 355
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": "",
+            "providerMetadata": {
+              "anthropic": {
+                "signature": "CAQShwcKEAgkGAI4AUIIdGhpbmtpbmcSDNQUshIddngnMbv6choMnZIQBEfUYzmDRqr1IjDDBQs4Ot3NacQitj1AgrdpMdqe7YdyrHBHBshvrD2EwYg/khnQkFvBBmU1k9S2UAIqpAYv2w+Ve6ncV+KGuaBILcHP3d3oOPUd57AXt/ETfS0F3LB3duEhv3Lu+oqbQ70yVeI/eJar8Txr+3PoQCMhefeapmByDOG5IYUqYCH7lP4XRVXMvKvTDZeGxuNACSNUsNQmYn9UbVYq3Ue2YIDpivDbftpviEVjDB3Rn4+/SUlvC10xSTYmtPg6EwUev0Tnse3Mhh/FfJ7pdEoBrD2KzJ/H2qYq4/NZM0LH0qpwTG+HQZaUskArSWPQvGdouTPUzPGtHYmtSCw3fKiMCOU7PSEoMw2RzAhztE0HIpFf5+Am1WQmKgEefC5GCmmtADDcqgXOblTP7TfuOMdpEb/Dy5duvSKr460fa3tfQO43LFp07X6PNG58IXHLHHz0PTo6JRPZ/VLWz7mHfKjKTyvZ4a1r1wZWUcceLwfIG+mFkK6mJx1qATaYbsOL3ktvVHks9wH/jUEHezSYeZc1K9GQB7JXz64qT5fbr+de7kYfxGJUaZVgW1Dn0hKfeU+ui9itO9SNiQWIekBKWZxSVJOqlhcki2jimZ88I6tBbteoDGI9vI41Vjl+QP8dULomksNKOoHs5b9j5CD/udU5Lyf3QksCb69HrZxmxbaYtubHOTR5KrERwDZPNqdygP+yms07B56Bv6/on6h5rKDeQViFhAsPXOr2aeuAOL6C4UVtzDpgkotkDpgnc96pIm7U7GMgz2MvCNxVxUuHTx9dS6/LYP5gM1Y/VEiD/ay88gNPlIj21kPjiaXg+Qjnz4TzXgzxBcPofI18F3CYYp2KSG5BwvVIxXFBiHSfQ/444m3+rddxXwJ3VtPWEgW+ylPkYcGBqu8zmRhWywH9I4Dbx8XGiJPPcFUo/29FAn1rQsrq5L5UGz3UaS8R1Gz3nuE/6PmFZvpoH4ygkX8DUemlFZJTq5y9BjjOYRLm4LYPlJpmwf5LpT//q75SFf5QAwPHbBFAWjyLd8RTxf8aa1ZtJFSHty42Qksvzox+gCh6zjRkD5Wz4/6NN1fybjlhtBxeIbifMMHMKo+YbcBuA/glBEwi2pKzWEWbZrXRuBWR4h3jn0e1JtZeGf0YAQ=="
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-end",
+            "id": "0"
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "text-start",
+            "id": "1"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-end",
+            "id": "1"
+          },
+          "wait": 74
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/root",
+                "value": "chiefs-score"
+              }
+            }
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/chiefs-score",
+                "value": {
+                  "type": "NflScoreboardCard",
+                  "props": {
+                    "team": "Kansas City Chiefs",
+                    "date": null
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 196
+        },
+        {
+          "chunk": {
+            "type": "finish-step"
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "finish",
+            "finishReason": "stop"
+          },
+          "wait": 0
+        }
+      ],
+      "prompt": "What's the Chiefs score?"
+    }
+  ],
+  "version": 1,
+  "responsesByUrl": {
+    "/api/nfl-scoreboard?team=Kansas+City+Chiefs": {
+      "asOf": 1797460913994,
+      "away": {
+        "abbreviation": "NE",
+        "isWinner": false,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+        "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/ne.png",
+        "name": "New England Patriots",
+        "periods": [],
+        "record": "7-6",
+        "score": null,
+        "shortName": "Patriots"
+      },
+      "broadcast": "ESPN/ABC",
+      "home": {
+        "abbreviation": "KC",
+        "isWinner": false,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+        "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/kc.png",
+        "name": "Kansas City Chiefs",
+        "periods": [],
+        "record": "9-4",
+        "score": null,
+        "shortName": "Chiefs"
+      },
+      "series": null,
+      "stage": null,
+      "startsAt": 1797902100000,
+      "state": "pre",
+      "status": "12/21 - 8:15 PM EST",
+      "venue": "Arrowhead Stadium"
+    }
+  }
+}

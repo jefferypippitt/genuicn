@@ -7,6 +7,7 @@ import { diffCatalogEntry } from "@/features/diff/diff-catalog";
 import { fileTreeCatalogEntry } from "@/features/file-tree/file-tree-catalog";
 import { converterCatalogEntry } from "@/features/converter/converter-catalog";
 import { newsCatalogEntry } from "@/features/news/news-catalog";
+import { nflScoreboardCatalogEntry } from "@/features/nfl-scoreboard/nfl-scoreboard-catalog";
 import { cryptoCatalogEntry } from "@/features/crypto/crypto-catalog";
 import { forecastCatalogEntry } from "@/features/forecast/forecast-catalog";
 import { boardingPassCatalogEntry } from "@/features/flights/flight-catalog";
@@ -41,6 +42,7 @@ export const catalog = defineCatalog(schema, {
     ForecastCard: forecastCatalogEntry,
     NbaCupCard: nbaCupCatalogEntry,
     NewsCard: newsCatalogEntry,
+    NflScoreboardCard: nflScoreboardCatalogEntry,
     PieChartCard: pieChartCatalogEntry,
     PlayerCard: playerCatalogEntry,
     QuoteCard: quoteCatalogEntry,

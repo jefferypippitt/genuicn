@@ -68,6 +68,11 @@ const CARD_PAGES = [
     title: "NBA scoreboard",
   },
   {
+    path: "/docs/nfl-scoreboard",
+    prompt: "What's the Chiefs score?",
+    title: "NFL scoreboard",
+  },
+  {
     path: "/docs/standings",
     prompt: "Show me the Western Conference standings.",
     title: "NBA standings",

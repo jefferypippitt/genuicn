@@ -228,6 +228,37 @@ The model only writes the card's props; the card fetches the score itself:
 Docs: ${origin}/docs/scoreboard`;
 }
 
+function nflScoreboardInstallPrompt(origin: string): string {
+  return `Add the NFL scoreboard card from genuicn to my Next.js app. It's a live scoreboard for one NFL game (both teams with their logos and records, the score, the quarter and clock or final, and a table of each quarter played so far) that the chat's model can show.
+
+${chatSetup(origin)}
+
+2. Install the card:
+npx shadcn@latest add ${origin}/r/nfl-scoreboard.json
+It adds features/nfl-scoreboard/ and app/api/nfl-scoreboard/route.ts, which the card loads scores from (ESPN's public site API, no API key). A game in progress reads its score again every 30 seconds. Team logos load as plain <img> tags from a.espncdn.com, with a letter tile when a logo is missing or blocked: if my app sets a Content-Security-Policy, add it to img-src.
+
+3. Turn the card on, one entry in each file, next to the CardGroup entry that is already there (keep it: it lets one reply show several cards):
+features/chat/chat-catalog.ts
+  import { nflScoreboardCatalogEntry } from "@/features/nfl-scoreboard/nfl-scoreboard-catalog";
+  NflScoreboardCard: nflScoreboardCatalogEntry,
+features/chat/chat-registry.tsx
+  import LiveNflScoreboardCard from "@/features/nfl-scoreboard/components/live-nfl-scoreboard-card";
+  NflScoreboardCard: ({ props, loading }) => (
+    <LiveNflScoreboardCard team={props.team || undefined} date={props.date} streaming={loading} />
+  ),
+features/chat/chat-steps.ts (the reply's thinking steps for this card)
+  import { nflScoreboardLookup } from "@/features/nfl-scoreboard/nfl-scoreboard-steps";
+  NflScoreboardCard: nflScoreboardLookup,
+
+4. Check it: run the dev server, open /chat and ask "What's the Chiefs score?", then "Scores for the Chiefs, the Cowboys and the Ravens?" for several cards in one reply.
+
+The model only writes the card's props; the card fetches the score itself:
+- team: string, the NFL team, e.g. "Kansas City Chiefs"
+- date: string | null, as YYYY-MM-DD (null means the team's current game: this week's, or the closest one to now)
+
+Docs: ${origin}/docs/nfl-scoreboard`;
+}
+
 function standingsInstallPrompt(origin: string): string {
   return `Add the NBA standings card from genuicn to my Next.js app. It's one conference's regular-season table (each team's place, logo, wins, losses, win percentage, games behind, conference, home, away and last-ten records, and streak) that the chat's model can show.
 
@@ -747,6 +778,7 @@ export const INSTALL_PROMPTS = {
   forecast: forecastInstallPrompt,
   "nba-cup": nbaCupInstallPrompt,
   news: newsInstallPrompt,
+  "nfl-scoreboard": nflScoreboardInstallPrompt,
   "pie-chart": pieChartInstallPrompt,
   player: playerInstallPrompt,
   quote: quoteInstallPrompt,

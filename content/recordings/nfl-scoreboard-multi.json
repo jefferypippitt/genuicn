@@ -1,0 +1,304 @@
+{
+  "turns": [
+    {
+      "chunks": [
+        {
+          "chunk": {
+            "type": "start",
+            "messageId": "0ruLZfPyd5zt4ORa"
+          },
+          "wait": 2
+        },
+        {
+          "chunk": {
+            "type": "start-step"
+          },
+          "wait": 893
+        },
+        {
+          "chunk": {
+            "type": "custom",
+            "kind": "anthropic.message_start",
+            "providerMetadata": {
+              "anthropic": {
+                "id": "msg_011Ci6DD8isaZiucstNjw9UF",
+                "model": "claude-haiku-5-5",
+                "usage": {
+                  "service_tier": "standard",
+                  "input_tokens": 12168,
+                  "cache_creation_input_tokens": 0,
+                  "cache_read_input_tokens": 0,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 0
+                  },
+                  "output_tokens": 3,
+                  "inference_geo": "global",
+                  "speed": "standard"
+                }
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-start",
+            "id": "0"
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": ""
+          },
+          "wait": 941
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": "",
+            "providerMetadata": {
+              "anthropic": {
+                "signature": "CAQSxQkKEAgkGAI4AUIIdGhpbmtpbmcSDJK9gOsRDR8uOyUexRoMPfPnbs/xn5JOOErJIjCvh4FqrNBt1nILlM+zsSWi4Bc5ZbMg260BqKDd3imcAUksJBRpqP6mUHphcmzRJawq4gitwCsWxAkYXkJ5QE4Q59fLOmEjSl/DOwKq54UUv0BYDzB9AUgOoJ4Qyp1YuJ1IruXPOYjUUtCpc7L7AybLvJMDvs9FBf9mISu7YxObcfXd4q/ND7y/LS8ScZqROFrAYXJo5T/MeXhA+CYtiGu+I6HTfh8i2sVEAUwt7TvvmHTOvNrIWe/aYogr8NUX83qZlzhWOnuBzeqfESOjcb1g1nXAcvggU16lNHJNn2Cw0WF/lflptCMCMAI/Z5P2o91sRpTdh/mD0Jhm3lUStGcczExIwesJjQHlhdCH9VQVhTJ5JyahiPRgLZlx368cng7B5Tm/tbsjHZ3aCRVKKC6ZRlBJ0NKUQB5rT1lhDO1+K69Hy0wqDyxxq/dmSS4Dt05npo2oFoF54DLk6hhRU8hb0T/iFTfArflv9NTK41EwnIDibxnl2vJ2rwg5JcdvnK6BGzhmQkebkqDBJpE+YNFjIlLWnWNzoh5NnkyUgizny2EVkC5p4TMedqRHwsNWVUGtVTKh2plg3UpQFTe0n7A11gZaY8Np5vAcb52XRk/RexkmiVhzKlv0J5L36iVjmwwWLDwCeipL+gRw3B+cLXPzcb3hGP+TDWmAlieGZANXyKj2g8VReeVdzs5NJa6mvURj+WVdwovQbEG+JnAUJMdpWkDaYbMw6oVWKCsm1Hdf4z/mEshNwb/ls9FKL5OUyvnzkMtQKwqi0kQqSWegc7VURrIfWSqcMTWwEFl/T7G6O6dk2ooL2AXcdEgc8SlQXICuk2uAT0o7GFCK3F4xnGl2zF20hvso3g8Ouo61d3grMo+fdOuMVxu9bjc3uJA4dma9NF4HOHK2dJ4pjX5Yiert3mdLctiqLTRwoQzM5eTDu9TC4lPVvUBX/aAZLLZlts3pysBeL/3Qb7bkK/6B+VsZ4Fb6SoCPB21/QFRBqFiZ2kui4uYrYvEPYE9HuYHBLubidNrS+8ZtEKLyhwhqG652/8EoneHDQ5pp9VWecdopq4iHdFhfNzjokNpYZyBf3Ba9vGv6vPTO/3wqrW8+Bk4c41QGqgJjt6lyHLp3VeGxJQQmZ0PRezz4aHI+6giFQKjV8Coh9ETaFJ0vWjGDTmnHlnAlII/svllIo94No+WF50tmqgz3kNToH0GxJHsG19h8xlRNhlBk1vSEag/nOxG48CA3ht1T6NGaB4wA7fTLii3ZKz+VzBpf9PDiUenXdZRsxQjV63NTWRXXfJPjxx6thHgZWPnYevU6Jy6EJ+3V+oImdwC45SP5XyishOHI5rj4mITP3TRXupq1qOhZ8jtXVD+r6hbEs67tcydaDmTOASWRpL1VkuLpytdPyH1uLqW2pP+7GTBope0sxiTX3dSAEeBbA6fo93rh+pwZFSwiMwx/lOC0CpDQqGOG3G0jQLAkFCCk0n7w3A7WFI5E4FOuEf3YsEmGboQlm9KHI6mOIuOgHE12bT107tV1Llbb7AfLLFhUQSB3NAJQcV959pWJoNBNuxIYAQ=="
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-end",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-start",
+            "id": "1"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-end",
+            "id": "1"
+          },
+          "wait": 51
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/root",
+                "value": "cards"
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/cards",
+                "value": {
+                  "type": "CardGroup",
+                  "props": {},
+                  "children": ["chiefs", "cowboys", "ravens"]
+                }
+              }
+            }
+          },
+          "wait": 151
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/chiefs",
+                "value": {
+                  "type": "NflScoreboardCard",
+                  "props": {
+                    "team": "Kansas City Chiefs",
+                    "date": null
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 159
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/cowboys",
+                "value": {
+                  "type": "NflScoreboardCard",
+                  "props": {
+                    "team": "Dallas Cowboys",
+                    "date": null
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 166
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/ravens",
+                "value": {
+                  "type": "NflScoreboardCard",
+                  "props": {
+                    "team": "Baltimore Ravens",
+                    "date": null
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 162
+        },
+        {
+          "chunk": {
+            "type": "finish-step"
+          },
+          "wait": 6
+        },
+        {
+          "chunk": {
+            "type": "finish",
+            "finishReason": "stop"
+          },
+          "wait": 1
+        }
+      ],
+      "prompt": "Scores for the Chiefs, the Cowboys, and the Ravens?"
+    }
+  ],
+  "version": 1,
+  "responsesByUrl": {
+    "/api/nfl-scoreboard?team=Kansas+City+Chiefs": {
+      "asOf": 1797460914807,
+      "away": {
+        "abbreviation": "NE",
+        "isWinner": false,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+        "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/ne.png",
+        "name": "New England Patriots",
+        "periods": [],
+        "record": "7-6",
+        "score": null,
+        "shortName": "Patriots"
+      },
+      "broadcast": "ESPN/ABC",
+      "home": {
+        "abbreviation": "KC",
+        "isWinner": false,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+        "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/kc.png",
+        "name": "Kansas City Chiefs",
+        "periods": [],
+        "record": "9-4",
+        "score": null,
+        "shortName": "Chiefs"
+      },
+      "series": null,
+      "stage": null,
+      "startsAt": 1797902100000,
+      "state": "pre",
+      "status": "12/21 - 8:15 PM EST",
+      "venue": "Arrowhead Stadium"
+    },
+    "/api/nfl-scoreboard?team=Dallas+Cowboys": {
+      "asOf": 1797460914848,
+      "away": {
+        "abbreviation": "DAL",
+        "isWinner": false,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+        "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/dal.png",
+        "name": "Dallas Cowboys",
+        "periods": [],
+        "record": "5-8",
+        "score": null,
+        "shortName": "Cowboys"
+      },
+      "broadcast": "CBS",
+      "home": {
+        "abbreviation": "LAR",
+        "isWinner": false,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+        "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/lar.png",
+        "name": "Los Angeles Rams",
+        "periods": [],
+        "record": "7-6",
+        "score": null,
+        "shortName": "Rams"
+      },
+      "series": null,
+      "stage": null,
+      "startsAt": 1797801900000,
+      "state": "pre",
+      "status": "12/20 - 4:25 PM EST",
+      "venue": "SoFi Stadium"
+    },
+    "/api/nfl-scoreboard?team=Baltimore+Ravens": {
+      "asOf": 1797460914880,
+      "away": {
+        "abbreviation": "BAL",
+        "isWinner": false,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+        "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/bal.png",
+        "name": "Baltimore Ravens",
+        "periods": [],
+        "record": "4-9",
+        "score": null,
+        "shortName": "Ravens"
+      },
+      "broadcast": "CBS",
+      "home": {
+        "abbreviation": "PIT",
+        "isWinner": false,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+        "logoDark": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/pit.png",
+        "name": "Pittsburgh Steelers",
+        "periods": [],
+        "record": "8-5",
+        "score": null,
+        "shortName": "Steelers"
+      },
+      "series": null,
+      "stage": null,
+      "startsAt": 1797789600000,
+      "state": "pre",
+      "status": "12/20 - 1:00 PM EST",
+      "venue": "Acrisure Stadium"
+    }
+  }
+}

@@ -183,6 +183,16 @@ const CARD_URLS = {
             `/api/news?${new URLSearchParams({ range, topic: topic.trim() })}`
         )
       : [],
+  NflScoreboardCard: ({ team, date }) => {
+    if (!(typeof team === "string" && team)) {
+      return [];
+    }
+    const parameters = new URLSearchParams({ team });
+    if (date) {
+      parameters.set("date", date);
+    }
+    return [`/api/nfl-scoreboard?${parameters}`];
+  },
   PieChartCard: ({ topic }) => topicUrls("/api/pie-chart", topic),
   PlayerCard: ({ players }) =>
     Array.isArray(players)

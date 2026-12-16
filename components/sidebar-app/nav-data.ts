@@ -116,6 +116,7 @@ export const NAV_SECTIONS: NavSection[] = [
         description:
           "One NFL game's live score, with both teams, the quarter, and the clock.",
         group: "NFL",
+        href: "/docs/nfl-scoreboard",
         label: "Scoreboard",
       },
       {

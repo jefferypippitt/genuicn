@@ -1,6 +1,7 @@
 import { candlestickLookup } from "@/features/candlestick/candlestick-steps";
 import { converterLookup } from "@/features/converter/converter-steps";
 import { newsLookup } from "@/features/news/news-steps";
+import { nflScoreboardLookup } from "@/features/nfl-scoreboard/nfl-scoreboard-steps";
 import { cryptoLookup } from "@/features/crypto/crypto-steps";
 import { forecastLookup } from "@/features/forecast/forecast-steps";
 import { boardingPassLookup } from "@/features/flights/flight-steps";
@@ -28,6 +29,7 @@ export const lookups: Record<string, CardLookup> = {
   ForecastCard: forecastLookup,
   NbaCupCard: nbaCupLookup,
   NewsCard: newsLookup,
+  NflScoreboardCard: nflScoreboardLookup,
   PieChartCard: pieChartLookup,
   PlayerCard: playerLookup,
   QuoteCard: quoteLookup,

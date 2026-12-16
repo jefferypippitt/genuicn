@@ -1570,6 +1570,62 @@
         "AI_GATEWAY_API_KEY": ""
       },
       "docs": "Turn the card on in the chat (one line in each file, see the comments in them):\n\n  features/chat/chat-catalog.ts:   NewsCard: newsCatalogEntry\n  features/chat/chat-registry.tsx: NewsCard: ({ props, loading }) => <LiveNewsCard topic={props.topic || undefined} range={props.range ?? \"week\"} streaming={loading} />\n  features/chat/chat-steps.ts:     NewsCard: newsLookup\n\nHeadlines load from /api/news (installed at app/api/news/route.ts). The route runs one Parallel web search (PARALLEL_API_KEY) and a small AI Gateway model (NEWS_MODEL, default anthropic/claude-haiku-5.5) that keeps real articles from the range and checks their dates. Only sites listed in features/news/news-sources.ts are searched and linked; edit the list to change them. Keep AI_GATEWAY_API_KEY set (same as chat)."
+    },
+    {
+      "name": "nfl-scoreboard",
+      "type": "registry:block",
+      "title": "NFL scoreboard",
+      "description": "A live NFL scoreboard card for json-render chats: one game with both teams' logos and records, the score, the quarter and clock, and the score of each quarter played so far, with its API route in front of ESPN's public scores.",
+      "dependencies": ["zod", "server-only"],
+      "registryDependencies": ["utils"],
+      "files": [
+        {
+          "path": "features/nfl-scoreboard/components/nfl-scoreboard-card.tsx",
+          "type": "registry:component",
+          "target": "features/nfl-scoreboard/components/nfl-scoreboard-card.tsx"
+        },
+        {
+          "path": "features/nfl-scoreboard/components/live-nfl-scoreboard-card.tsx",
+          "type": "registry:component",
+          "target": "features/nfl-scoreboard/components/live-nfl-scoreboard-card.tsx"
+        },
+        {
+          "path": "features/nfl-scoreboard/nfl-scoreboard-catalog.ts",
+          "type": "registry:lib",
+          "target": "features/nfl-scoreboard/nfl-scoreboard-catalog.ts"
+        },
+        {
+          "path": "features/nfl-scoreboard/nfl-scoreboard-steps.ts",
+          "type": "registry:lib",
+          "target": "features/nfl-scoreboard/nfl-scoreboard-steps.ts"
+        },
+        {
+          "path": "features/nfl-scoreboard/nfl-scoreboard-requests.ts",
+          "type": "registry:lib",
+          "target": "features/nfl-scoreboard/nfl-scoreboard-requests.ts"
+        },
+        {
+          "path": "features/nfl-scoreboard/nfl-scoreboard-queries.ts",
+          "type": "registry:lib",
+          "target": "features/nfl-scoreboard/nfl-scoreboard-queries.ts"
+        },
+        {
+          "path": "features/nfl-scoreboard/nfl-scoreboard-schema.ts",
+          "type": "registry:lib",
+          "target": "features/nfl-scoreboard/nfl-scoreboard-schema.ts"
+        },
+        {
+          "path": "app/api/nfl-scoreboard/route.ts",
+          "type": "registry:page",
+          "target": "app/api/nfl-scoreboard/route.ts"
+        },
+        {
+          "path": "lib/card-frame.ts",
+          "type": "registry:lib",
+          "target": "lib/card-frame.ts"
+        }
+      ],
+      "docs": "Turn the card on in the chat (one line in each file, see the comments in them):\n\n  features/chat/chat-catalog.ts:   NflScoreboardCard: nflScoreboardCatalogEntry\n  features/chat/chat-registry.tsx: NflScoreboardCard: ({ props, loading }) => <LiveNflScoreboardCard team={props.team || undefined} date={props.date} streaming={loading} />\n  features/chat/chat-steps.ts:     NflScoreboardCard: nflScoreboardLookup\n\nScores load from /api/nfl-scoreboard (installed at app/api/nfl-scoreboard/route.ts), backed by ESPN's public site API. No API key needed; a game in progress refreshes its score every 30 seconds."
     }
   ]
 }
