@@ -32,6 +32,7 @@ import {
   GALLERY_PIE_CHART,
   GALLERY_RADAR_CHART,
   GALLERY_RADIAL_CHART,
+  GALLERY_RECIPE,
   GALLERY_SCOREBOARD,
   GALLERY_STACK_TRACE,
   GALLERY_TERMINAL,
@@ -41,6 +42,7 @@ import NflScoreboardCard from "@/features/nfl-scoreboard/components/nfl-scoreboa
 import { PieChartCard } from "@/features/pie-chart/components/pie-chart-card";
 import { RadarChartCard } from "@/features/radar-chart/components/radar-chart-card";
 import { RadialChartCard } from "@/features/radial-chart/components/radial-chart-card";
+import { RecipeCard } from "@/features/recipe/components/recipe-card";
 import ScoreboardCard from "@/features/scoreboard/components/scoreboard-card";
 import StackTraceCard from "@/features/stack-trace/components/stack-trace-card";
 import TerminalCard from "@/features/terminal/components/terminal-card";
@@ -117,6 +119,12 @@ const SLIDES: readonly {
     card: <ConverterCard {...GALLERY_CONVERTER} />,
     href: "/docs/converter",
     label: "Converter",
+  },
+  {
+    card: <RecipeCard state="ready" data={GALLERY_RECIPE} />,
+    href: "/docs/recipe",
+    label: "Recipe",
+    width: "list",
   },
   {
     card: <GalleryNews />,

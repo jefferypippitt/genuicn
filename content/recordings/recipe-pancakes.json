@@ -1,0 +1,264 @@
+{
+  "turns": [
+    {
+      "chunks": [
+        {
+          "chunk": {
+            "type": "start",
+            "messageId": "SnNqQuZQ7JfLl89b"
+          },
+          "wait": 2
+        },
+        {
+          "chunk": {
+            "type": "start-step"
+          },
+          "wait": 515
+        },
+        {
+          "chunk": {
+            "type": "custom",
+            "kind": "anthropic.message_start",
+            "providerMetadata": {
+              "anthropic": {
+                "id": "msg_011Ci6GDfAZBKdbNS2CaYYGk",
+                "model": "claude-haiku-5-5",
+                "usage": {
+                  "service_tier": "standard",
+                  "input_tokens": 12412,
+                  "cache_creation_input_tokens": 0,
+                  "cache_read_input_tokens": 0,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 0
+                  },
+                  "output_tokens": 2,
+                  "inference_geo": "global",
+                  "speed": "standard"
+                }
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-start",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": ""
+          },
+          "wait": 293
+        },
+        {
+          "chunk": {
+            "type": "reasoning-delta",
+            "id": "0",
+            "delta": "",
+            "providerMetadata": {
+              "anthropic": {
+                "signature": "CAQSwQYKEAgkGAI4AUIIdGhpbmtpbmcSDHdF/hncokpcNgonFBoM7RHoiqEI9ncNmeUWIjC6xflindpZJAYPBTHhLvHB3s4D2e6wCCE97KEb1JE23vy+KjEy4gjlkheERoPvpYQq3gWJEQoZO+9KpuLlk/HPDDeL62T/DOt8zCSQjBZjZF3bqLilZTV2bNilCPLEY/jzjLHePRAt3OLXGvCw2wPWzXz316EKXd+8lCgmlGz628vmHSQ7arWEJGamEZNpRlbhlO/Lcpztn3eGOFjarsBlzVM65FhomWHU1EvHi/XAvTabsLUxGIte+Ju6UhKDspTEHfMN+TrnyJudevHpAlF5A6ttFH2UhGeCwZZuyBOtcr7xj0YhGCZAfBk/VoNJFHJXAKb5Ayel0fpZ1RgiaZf5jYXhF9VCAtuPqkifsDEIuqZMBZg3dZUTMeRec75y28Bs8MCpQJkRfJDg2QijJnGEVUd3oZGBgyupcsKSuUR4RtgsI/MVCdiMwQ4iY4yZTh1cDxbcZz3VyIpsW8Vz/Q/8q11juK3/hsFS3Sh2hv+ih6I/PuRpnvfJgutJ6Qg24tsNU/HIFnuUAms2FPOCHiJ12IJ6YNtYz+Wcq6cTf9vY25xT/jMipo9nhI73a7IEMvMb7qWw5i3yASzRdJoOtlKRVwRALtcdTu25aphSBLEhQA0sIjZH9mmEXYw5pnTaRwv4JPRrTrelPrCMSXUtqP9kCPScVf5Xc9KgRUi/aG+q4kw2C/U25vuliKi/f+rddRRt4nDwqBVhUsEfKj2yXahoMNAXgl0g2oXVqE1vXrcwBtu4kGh3eIQ0Q6LqruQxnkHEkVIZ8h43MlU7tag/Z/OrSJU10poQUH58l5slQmIGCqnCgap6D4U+x1ibpASuNS9XcETvIphQstzdm2lEti/7LR5lBv39xDWdY5cvpxryzRygp8ACZ1b9lv78Zi+r5xFjOLUTYA6dV37jzyBF3zk9YckZbIiaM5ihGe+wOyk1/iI6mRxqKy6EFExYlZGkzTPJRtPVnJR1m3ayVa6LbPh5piEw+SrOtbBRuARlEtKr6nVQukHVtgdh5Pa6C5FGdl3emgq7SERItm+HR2Y0Pk8sIhgB"
+              }
+            }
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "reasoning-end",
+            "id": "0"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-start",
+            "id": "1"
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "text-end",
+            "id": "1"
+          },
+          "wait": 56
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/root",
+                "value": "recipe"
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/recipe",
+                "value": {
+                  "type": "RecipeCard",
+                  "props": {
+                    "dish": "fluffy buttermilk pancakes",
+                    "servings": 2
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 171
+        },
+        {
+          "chunk": {
+            "type": "finish-step"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "finish",
+            "finishReason": "stop"
+          },
+          "wait": 0
+        }
+      ],
+      "prompt": "Give me a fluffy buttermilk pancake recipe for 2"
+    }
+  ],
+  "version": 1,
+  "responsesByUrl": {
+    "/api/recipe?dish=fluffy+buttermilk+pancakes": {
+      "asOf": 1797463294750,
+      "cookMinutes": 20,
+      "description": "Light, classic buttermilk pancakes made with a rested batter and an optional extra-fluffy egg-white variation.",
+      "dish": "fluffy buttermilk pancakes",
+      "ingredients": [
+        {
+          "amount": 240,
+          "item": "unbleached all-purpose flour",
+          "note": null,
+          "unit": "g"
+        },
+        {
+          "amount": 35,
+          "item": "granulated sugar",
+          "note": null,
+          "unit": "g"
+        },
+        {
+          "amount": 1,
+          "item": "baking powder",
+          "note": null,
+          "unit": "tsp"
+        },
+        {
+          "amount": 1,
+          "item": "baking soda",
+          "note": null,
+          "unit": "tsp"
+        },
+        {
+          "amount": 0.5,
+          "item": "table salt",
+          "note": null,
+          "unit": "tsp"
+        },
+        {
+          "amount": 1,
+          "item": "large egg",
+          "note": null,
+          "unit": null
+        },
+        {
+          "amount": 454,
+          "item": "buttermilk",
+          "note": null,
+          "unit": "g"
+        },
+        {
+          "amount": 28,
+          "item": "butter",
+          "note": "melted, or use 25 g vegetable oil",
+          "unit": "g"
+        },
+        {
+          "amount": 1.5,
+          "item": "vanilla extract",
+          "note": "optional",
+          "unit": "tsp"
+        }
+      ],
+      "nutrition": {
+        "calories": 375,
+        "carbsGrams": 60,
+        "fatGrams": 10,
+        "fiberGrams": 2,
+        "proteinGrams": 12
+      },
+      "prepMinutes": 10,
+      "servings": 4,
+      "sourceHref": "http://www.kingarthurbaking.com/recipes/buttermilk-pancakes-recipe",
+      "sourceLabel": "King Arthur Baking",
+      "steps": [
+        {
+          "instruction": "In a large bowl, whisk together the flour, sugar, baking powder, baking soda, and salt.",
+          "minutes": null,
+          "title": "Mix dry ingredients"
+        },
+        {
+          "instruction": "In a separate bowl or large measuring cup, whisk together the egg, buttermilk, melted butter or oil, and vanilla.",
+          "minutes": null,
+          "title": "Whisk wet ingredients"
+        },
+        {
+          "instruction": "Pour the wet ingredients into the dry ingredients, stirring until fairly smooth; some small lumps are OK.",
+          "minutes": null,
+          "title": "Combine batter"
+        },
+        {
+          "instruction": "Let the batter rest, uncovered, while you heat the pan.",
+          "minutes": 15,
+          "title": "Rest the batter"
+        },
+        {
+          "instruction": "Heat a large skillet over medium heat or preheat a griddle to 350°F until a droplet of water skitters across the surface. Lightly grease the pan with butter or oil.",
+          "minutes": null,
+          "title": "Heat the griddle"
+        },
+        {
+          "instruction": "Spoon the batter 1/4 cup at a time onto the hot surface, using a 4-tablespoon scoop if you have one.",
+          "minutes": null,
+          "title": "Portion the batter"
+        },
+        {
+          "instruction": "Cook until bubbles form on top and the bottoms are brown, about 1 to 2 minutes. Flip and cook until the second side is brown, 1 to 2 minutes longer.",
+          "minutes": 2,
+          "title": "Cook and flip"
+        },
+        {
+          "instruction": "Serve immediately, or hold briefly in a warm oven. Leftovers can be frozen the same day and reheated in a 250°F oven.",
+          "minutes": null,
+          "title": "Serve or store"
+        }
+      ],
+      "title": "Fluffy Buttermilk Pancakes"
+    }
+  }
+}

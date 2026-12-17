@@ -219,6 +219,7 @@ export const NAV_SECTIONS: NavSection[] = [
       {
         description:
           "Ingredients, a step-by-step cooking mode, and nutrition facts.",
+        href: "/docs/recipe",
         label: "Recipe",
       },
       {

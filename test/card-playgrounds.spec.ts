@@ -58,6 +58,11 @@ const CARD_PAGES = [
     title: "Converter",
   },
   {
+    path: "/docs/recipe",
+    prompt: "How do I make classic spaghetti carbonara?",
+    title: "Recipe",
+  },
+  {
     path: "/docs/news",
     prompt: "Any news about SpaceX Starship?",
     title: "News",

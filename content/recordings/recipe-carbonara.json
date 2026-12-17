@@ -1,0 +1,216 @@
+{
+  "turns": [
+    {
+      "chunks": [
+        {
+          "chunk": {
+            "type": "start",
+            "messageId": "OheVPIVNXJvpbiSJ"
+          },
+          "wait": 2
+        },
+        {
+          "chunk": {
+            "type": "start-step"
+          },
+          "wait": 700
+        },
+        {
+          "chunk": {
+            "type": "custom",
+            "kind": "anthropic.message_start",
+            "providerMetadata": {
+              "anthropic": {
+                "id": "msg_011Ci6HuJZ3z4KYXsDmbRyTV",
+                "model": "claude-haiku-5-5",
+                "usage": {
+                  "service_tier": "standard",
+                  "input_tokens": 12470,
+                  "cache_creation_input_tokens": 0,
+                  "cache_read_input_tokens": 0,
+                  "cache_creation": {
+                    "ephemeral_5m_input_tokens": 0,
+                    "ephemeral_1h_input_tokens": 0
+                  },
+                  "output_tokens": 8,
+                  "inference_geo": "global",
+                  "speed": "standard"
+                }
+              }
+            }
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "text-start",
+            "id": "0"
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "text-end",
+            "id": "0"
+          },
+          "wait": 83
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/root",
+                "value": "recipe"
+              }
+            }
+          },
+          "wait": 1
+        },
+        {
+          "chunk": {
+            "type": "data-spec",
+            "data": {
+              "type": "patch",
+              "patch": {
+                "op": "add",
+                "path": "/elements/recipe",
+                "value": {
+                  "type": "RecipeCard",
+                  "props": {
+                    "dish": "classic spaghetti carbonara"
+                  },
+                  "children": []
+                }
+              }
+            }
+          },
+          "wait": 129
+        },
+        {
+          "chunk": {
+            "type": "finish-step"
+          },
+          "wait": 0
+        },
+        {
+          "chunk": {
+            "type": "finish",
+            "finishReason": "stop"
+          },
+          "wait": 3
+        }
+      ],
+      "prompt": "How do I make classic spaghetti carbonara?"
+    }
+  ],
+  "version": 1,
+  "responsesByUrl": {
+    "/api/recipe?dish=classic+spaghetti+carbonara": {
+      "asOf": 1797464632056,
+      "cookMinutes": 20,
+      "description": "A rich, silky Roman pasta made with crisp guanciale, Pecorino Romano, eggs, and black pepper, with no cream.",
+      "dish": "classic spaghetti carbonara",
+      "ingredients": [
+        {
+          "amount": 4,
+          "item": "large eggs",
+          "note": "at room temperature",
+          "unit": null
+        },
+        {
+          "amount": 2,
+          "item": "large egg yolks",
+          "note": "at room temperature",
+          "unit": null
+        },
+        {
+          "amount": 8,
+          "item": "guanciale or pancetta",
+          "note": "cut into 1/2-inch matchsticks",
+          "unit": "oz"
+        },
+        {
+          "amount": 1,
+          "item": "dry spaghetti",
+          "note": null,
+          "unit": "lb"
+        },
+        {
+          "amount": 2,
+          "item": "kosher salt",
+          "note": "plus more as needed",
+          "unit": "tsp"
+        },
+        {
+          "amount": 1,
+          "item": "Pecorino Romano",
+          "note": "finely grated, not pre-grated",
+          "unit": "oz"
+        },
+        {
+          "amount": 1,
+          "item": "coarsely ground black pepper",
+          "note": "plus more for serving",
+          "unit": "tsp"
+        }
+      ],
+      "nutrition": {
+        "calories": 485,
+        "carbsGrams": 57,
+        "fatGrams": 23,
+        "fiberGrams": 2,
+        "proteinGrams": 23
+      },
+      "prepMinutes": 10,
+      "servings": 6,
+      "sourceHref": "https://www.thekitchn.com/carbonara-recipe-23613143",
+      "sourceLabel": "The Kitchn",
+      "steps": [
+        {
+          "instruction": "Bring a large pot of water to a boil over medium-high heat.",
+          "minutes": null,
+          "title": "Boil pasta water"
+        },
+        {
+          "instruction": "Cook the matchstick guanciale over medium heat until it sizzles, then reduce to medium low and cook, stirring occasionally, until browned and crisp. Transfer to a plate with a slotted spoon.",
+          "minutes": 8,
+          "title": "Render the guanciale"
+        },
+        {
+          "instruction": "Whisk the eggs and yolks in a medium bowl. Add the finely grated Pecorino Romano and a pinch of kosher salt and whisk until combined.",
+          "minutes": null,
+          "title": "Whisk the egg mixture"
+        },
+        {
+          "instruction": "Add the spaghetti and 2 teaspoons kosher salt to the boiling water and cook until just al dente, 8 to 12 minutes.",
+          "minutes": 10,
+          "title": "Cook the spaghetti"
+        },
+        {
+          "instruction": "Add the black pepper to the skillet, turn off the heat, and stir. Let cool for 1 minute. While whisking constantly, slowly stream in 1 tablespoon of the guanciale fat, then 1/4 cup of the pasta cooking water into the egg mixture.",
+          "minutes": 1,
+          "title": "Cool and temper eggs"
+        },
+        {
+          "instruction": "Transfer the drained spaghetti directly to the skillet with tongs. Add 1/4 cup pasta water and toss until the pasta is well coated and most of the water and fat have been absorbed.",
+          "minutes": null,
+          "title": "Toss pasta in fat"
+        },
+        {
+          "instruction": "While tossing constantly, pour the egg mixture into the center of the pasta, then add the guanciale and keep tossing until the sauce coats the pasta. If it is too thin, cook on the lowest heat, tossing constantly, until slightly thickened.",
+          "minutes": null,
+          "title": "Add egg sauce"
+        },
+        {
+          "instruction": "Taste and season with more salt and black pepper as needed. Serve immediately with extra Pecorino and pepper on top.",
+          "minutes": null,
+          "title": "Season and serve"
+        }
+      ],
+      "title": "Classic Carbonara"
+    }
+  }
+}

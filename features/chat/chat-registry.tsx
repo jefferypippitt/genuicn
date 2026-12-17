@@ -22,6 +22,7 @@ import { LiveBarChartCard } from "@/features/bar-chart/components/live-bar-chart
 import { LivePieChartCard } from "@/features/pie-chart/components/live-pie-chart-card";
 import { LiveRadarChartCard } from "@/features/radar-chart/components/live-radar-chart-card";
 import { LiveRadialChartCard } from "@/features/radial-chart/components/live-radial-chart-card";
+import { LiveRecipeCard } from "@/features/recipe/components/live-recipe-card";
 import StackTraceCard from "@/features/stack-trace/components/stack-trace-card";
 import LiveStandingsCard from "@/features/standings/components/live-standings-card";
 import LiveWinProbabilityCard from "@/features/win-probability/components/live-win-probability-card";
@@ -150,6 +151,13 @@ export const { registry } = defineRegistry(catalog, {
     RadialChartCard: ({ props, loading }) => (
       <LiveRadialChartCard
         topic={props.topic || undefined}
+        streaming={loading}
+      />
+    ),
+    RecipeCard: ({ props, loading }) => (
+      <LiveRecipeCard
+        dish={props.dish || undefined}
+        servings={props.servings}
         streaming={loading}
       />
     ),

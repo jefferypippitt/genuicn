@@ -209,6 +209,10 @@ const CARD_URLS = {
       : [],
   RadarChartCard: ({ topic }) => topicUrls("/api/radar-chart", topic),
   RadialChartCard: ({ topic }) => topicUrls("/api/radial-chart", topic),
+  RecipeCard: ({ dish }) =>
+    typeof dish === "string" && dish.trim()
+      ? [`/api/recipe?${new URLSearchParams({ dish: dish.trim() })}`]
+      : [],
   ScoreboardCard: ({ team, date }) => {
     if (!(typeof team === "string" && team)) {
       return [];

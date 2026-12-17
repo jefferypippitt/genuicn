@@ -31,6 +31,7 @@ import type { PieChartData } from "@/features/pie-chart/pie-chart-schema";
 import type { QuoteData, QuoteRange } from "@/features/quote/quote-schema";
 import type { RadarChartData } from "@/features/radar-chart/radar-chart-schema";
 import type { RadialChartData } from "@/features/radial-chart/radial-chart-schema";
+import type { RecipeData } from "@/features/recipe/recipe-schema";
 import type { ScoreboardData } from "@/features/scoreboard/scoreboard-schema";
 import type {
   TerminalShell,
@@ -67,6 +68,73 @@ export const GALLERY_CONVERTER = {
   from: "miles",
   to: "km",
 } as const;
+
+/**
+Classic spaghetti carbonara for the homepage gallery.
+*/
+export const GALLERY_RECIPE: RecipeData = {
+  asOf: 1_765_800_000_000,
+  cookMinutes: 15,
+  description:
+    "Silky Roman pasta emulsified with egg yolks, Pecorino Romano, and freshly cracked black pepper.",
+  dish: "classic spaghetti carbonara",
+  ingredients: [
+    { amount: 400, item: "spaghetti", note: null, unit: "g" },
+    {
+      amount: 150,
+      item: "guanciale",
+      note: "cut into small strips",
+      unit: "g",
+    },
+    { amount: 4, item: "egg yolks", note: "plus 1 whole egg", unit: null },
+    { amount: 80, item: "Pecorino Romano", note: "finely grated", unit: "g" },
+    { amount: 1.5, item: "black pepper", note: "freshly cracked", unit: "tsp" },
+    {
+      amount: null,
+      item: "kosher salt",
+      note: "for the pasta water",
+      unit: null,
+    },
+  ],
+  nutrition: {
+    calories: 620,
+    carbsGrams: 66,
+    fatGrams: 24,
+    fiberGrams: 3,
+    proteinGrams: 29,
+  },
+  prepMinutes: 10,
+  servings: 4,
+  sourceHref: "https://www.seriouseats.com/pasta-alla-carbonara-recipe",
+  sourceLabel: "Serious Eats",
+  steps: [
+    {
+      instruction:
+        "Bring a large pot of salted water to a boil and cook the spaghetti until just shy of al dente, reserving 1 cup of starchy pasta water.",
+      minutes: 9,
+      title: "Boil the pasta",
+    },
+    {
+      instruction:
+        "Render the guanciale in a cold skillet over medium-low heat until crisp and golden, then turn off the heat.",
+      minutes: 6,
+      title: "Crisp the guanciale",
+    },
+    {
+      instruction:
+        "Whisk the egg yolks, whole egg, grated Pecorino, and cracked black pepper in a bowl until thick and smooth.",
+      minutes: null,
+      title: "Mix the sauce",
+    },
+    {
+      instruction:
+        "Toss the hot spaghetti in the off-heat skillet with the guanciale, stir in the egg mixture with splashes of pasta water until glossy, and serve immediately.",
+      minutes: 2,
+      title: "Emulsify and serve",
+    },
+  ],
+  title: "Spaghetti Carbonara",
+};
 
 /**
 SpaceX Starship headlines from the outlets on the news list, one search per range of the card's switch.

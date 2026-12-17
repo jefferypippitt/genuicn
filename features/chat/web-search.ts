@@ -49,7 +49,7 @@ export function createWebSearch(model: string) {
 
   return tool({
     description:
-      "Search the web for facts no card covers: history, how-many and who/why questions, recent events. Returns numbered results; cite them as [n].",
+      "Search the web ONLY for facts no card covers: history, how-many and who/why questions, general explanations. Never call this when a card fits (recipes, news, charts, weather, stocks, crypto, flights, sports) — cards fetch their own live data. Returns numbered results; cite them as [n].",
     execute: async ({ objective, queries }, options) => {
       const response = await search.execute?.(
         { objective, search_queries: queries },

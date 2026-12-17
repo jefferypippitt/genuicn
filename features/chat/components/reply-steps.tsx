@@ -196,6 +196,7 @@ function writeSteps(written: string, isWritten: boolean, isDone: boolean) {
 
 function buildSteps({
   isResearching,
+  hasLookup,
   isSearched,
   isRead,
   isWritten,
@@ -205,6 +206,7 @@ function buildSteps({
   written,
 }: {
   isResearching: boolean;
+  hasLookup: boolean;
   isSearched: boolean;
   isRead: boolean;
   isWritten: boolean;
@@ -230,15 +232,19 @@ function buildSteps({
     ];
   }
 
+  let searchLabel = isSearched ? "Searched the web" : "Searching the web";
+  if (cards.length > 0) {
+    searchLabel = `Looking up ${listOf(cards.map((card) => card.subject))}`;
+  } else if (hasLookup) {
+    searchLabel = "Looking up";
+  }
+
   return [
     {
       done: isSearched,
       icon: "search",
       key: "search",
-      label:
-        cards.length > 0
-          ? `Looking up ${listOf(cards.map((card) => card.subject))}`
-          : "Searched the web",
+      label: searchLabel,
     },
     {
       children:
@@ -299,6 +305,42 @@ function writtenOf(spec: Spec | null): string | null {
   return nouns.length > 0 ? listOf(nouns) : null;
 }
 
+function areCardsFetched(
+  cards: readonly Card[],
+  loads: Record<string, Load>,
+  hasLookup: boolean
+): boolean {
+  if (cards.length === 0) {
+    return !hasLookup;
+  }
+  return cards.every((card) => {
+    const load = loads[card.key];
+    return load && load.status !== "loading";
+  });
+}
+
+function isSearchComplete({
+  search,
+  hasText,
+  streaming,
+  hasCards,
+}: {
+  search: WebSearchProgress | null;
+  hasText: boolean;
+  streaming: boolean;
+  hasCards: boolean;
+}): boolean {
+  if (!search) {
+    return true;
+  }
+  if (!search.isDone) {
+    return false;
+  }
+  // Hold completion while streaming between webSearch and a possible card so
+  // the steps never advance to "Read N sources" and jump backwards when the card arrives.
+  return hasText || !streaming || hasCards;
+}
+
 /**
 One flow for every reply: Thinking → steps → Done, then the steps fold into "Worked for Ns" and the cards show. Only the steps differ: a card that looks its data up gets Looking up → Read N sources → Done; a code block or terminal gets the minimal Writing → Done.
 Card stays last — onFinish runs only after Done.
@@ -325,15 +367,18 @@ export function ReplySteps({
   */
   const [foldedAfter, setFoldedAfter] = useState<number | null>(null);
 
+  const hasLookup = hasLookupCard(spec);
   const isStarted = hasText || spec !== null || search !== null;
   const isWritten = isStarted && !streaming;
-  const isFetched = cards.every((card) => {
-    const load = loads[card.key];
-    return load && load.status !== "loading";
-  });
+  const isFetched = areCardsFetched(cards, loads, hasLookup);
   const isSearched =
-    (search ? search.isDone : true) && (cards.length === 0 || isFetched);
-  const isResearching = Boolean(search) || cards.length > 0;
+    isSearchComplete({
+      hasCards: cards.length > 0,
+      hasText,
+      search,
+      streaming,
+    }) && isFetched;
+  const isResearching = Boolean(search) || hasLookup || cards.length > 0;
   const canMarkRead = isStarted && isSearched;
   const hasBeatElapsed = useHasReadBeatElapsed(canMarkRead && isResearching);
 
@@ -383,6 +428,7 @@ export function ReplySteps({
   const sources = pickSources(researched, fromSearch, cards);
   const steps = buildSteps({
     cards,
+    hasLookup,
     isDone,
     isRead,
     isResearching,

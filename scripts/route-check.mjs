@@ -195,6 +195,20 @@ const CASES = [
   },
   { card: ["ScoreboardCard"], prompt: "What's the Lakers score?" },
 
+  // Cooking & recipes: the Recipe card.
+  {
+    card: ["RecipeCard"],
+    prompt: "How do I make classic spaghetti carbonara?",
+  },
+  {
+    card: ["RecipeCard"],
+    prompt: "Give me a quick high-protein banana pancake recipe for 2",
+  },
+  {
+    card: ["RecipeCard"],
+    prompt: "Easy weeknight chicken stir fry recipe",
+  },
+
   // Either reading is fair.
   {
     card: ["WeatherCard", "ForecastCard"],

@@ -22,6 +22,7 @@ import { barLimit } from "@/features/bar-chart/bar-chart-schema";
 import { primePieChart } from "@/features/pie-chart/pie-chart-requests";
 import { primeRadarChart } from "@/features/radar-chart/radar-chart-requests";
 import { primeRadialChart } from "@/features/radial-chart/radial-chart-requests";
+import { primeRecipe } from "@/features/recipe/recipe-requests";
 import { primeQuote } from "@/features/quote/quote-requests";
 import { QUOTE_RANGES } from "@/features/quote/quote-schema";
 import { primeScoreboard } from "@/features/scoreboard/scoreboard-requests";
@@ -35,6 +36,7 @@ import type { BarChartData } from "@/features/bar-chart/bar-chart-schema";
 import type { PieChartData } from "@/features/pie-chart/pie-chart-schema";
 import type { RadarChartData } from "@/features/radar-chart/radar-chart-schema";
 import type { RadialChartData } from "@/features/radial-chart/radial-chart-schema";
+import type { RecipeData } from "@/features/recipe/recipe-schema";
 import type { CandlestickData } from "@/features/candlestick/candlestick-schema";
 import type { ExchangeRateData } from "@/features/converter/converter-schema";
 import type { NewsData } from "@/features/news/news-schema";
@@ -241,6 +243,29 @@ function primeSportsData(
   }
 }
 
+function didPrimeEveryday(
+  pathname: string,
+  searchParameters: URLSearchParams,
+  data: unknown
+): boolean {
+  if (pathname === "/api/exchange-rate") {
+    primeExchangeRate(data as ExchangeRateData);
+    return true;
+  }
+  const newsTopic = searchParameters.get("topic");
+  const newsRange = searchParameters.get("range");
+  if (pathname === "/api/news" && newsTopic && isNewsRange(newsRange)) {
+    primeNews(newsTopic, newsRange, data as NewsData);
+    return true;
+  }
+  const recipeDish = searchParameters.get("dish");
+  if (pathname === "/api/recipe" && recipeDish) {
+    primeRecipe(recipeDish, data as RecipeData);
+    return true;
+  }
+  return false;
+}
+
 export function primeCardData({ responsesByUrl }: ChatRecording) {
   if (!responsesByUrl) {
     return;
@@ -250,7 +275,8 @@ export function primeCardData({ responsesByUrl }: ChatRecording) {
     const { pathname, searchParams } = new URL(requestUrl, URL_BASE);
     if (
       didPrimeChart(pathname, searchParams, data) ||
-      didPrimePlace(pathname, searchParams, data)
+      didPrimePlace(pathname, searchParams, data) ||
+      didPrimeEveryday(pathname, searchParams, data)
     ) {
       continue;
     }
@@ -261,8 +287,6 @@ export function primeCardData({ responsesByUrl }: ChatRecording) {
     const flight = searchParams.get("flight");
     const date = searchParams.get("date");
     const symbol = searchParams.get("symbol");
-    const newsTopic = searchParams.get("topic");
-    const newsRange = searchParams.get("range");
     const cryptoRange =
       CRYPTO_RANGES.find((value) => value === searchParams.get("range")) ??
       "24h";
@@ -277,14 +301,6 @@ export function primeCardData({ responsesByUrl }: ChatRecording) {
         isCandlestickRange(candleRange) ? candleRange : "1m",
         data as CandlestickData
       );
-    } else if (pathname === "/api/exchange-rate") {
-      primeExchangeRate(data as ExchangeRateData);
-    } else if (
-      pathname === "/api/news" &&
-      newsTopic &&
-      isNewsRange(newsRange)
-    ) {
-      primeNews(newsTopic, newsRange, data as NewsData);
     } else if (pathname === "/api/crypto" && symbol) {
       primeCrypto(symbol, cryptoRange, data as CryptoData);
     } else {

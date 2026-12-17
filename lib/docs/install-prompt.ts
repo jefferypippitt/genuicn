@@ -764,6 +764,37 @@ The model only writes the card's props; the card fetches the headlines itself:
 Docs: ${origin}/docs/news`;
 }
 
+function recipeInstallPrompt(origin: string): string {
+  return `Add the Recipe card from genuicn to my Next.js app. It's a live recipe card (real-time web search and recipe extraction with compact tabs for checkable scaled ingredients, step-by-step cooking mode with timers, per-serving nutrition facts, and a source link) that the chat's model can show.
+
+${chatSetup(origin)}
+
+2. Install the card:
+npx shadcn@latest add ${origin}/r/recipe.json
+It adds features/recipe/ and app/api/recipe/route.ts. The route searches the web in real time with Parallel (PARALLEL_API_KEY in .env.local) and extracts a real recipe page with a small AI Gateway model (RECIPE_MODEL, default anthropic/claude-haiku-5.5; uses AI_GATEWAY_API_KEY like chat). Don't edit the API route.
+
+3. Turn the card on, one entry in each file, next to the CardGroup entry that is already there (keep it: it lets one reply show several cards):
+features/chat/chat-catalog.ts
+  import { recipeCatalogEntry } from "@/features/recipe/recipe-catalog";
+  RecipeCard: recipeCatalogEntry,
+features/chat/chat-registry.tsx
+  import { LiveRecipeCard } from "@/features/recipe/components/live-recipe-card";
+  RecipeCard: ({ props, loading }) => (
+    <LiveRecipeCard dish={props.dish || undefined} servings={props.servings} streaming={loading} />
+  ),
+features/chat/chat-steps.ts (the reply's thinking steps for this card)
+  import { recipeLookup } from "@/features/recipe/recipe-steps";
+  RecipeCard: recipeLookup,
+
+4. Check it: run the dev server, open /chat and ask "How do I make classic spaghetti carbonara?" or "Give me a buttermilk pancake recipe for 2".
+
+The model only writes the card's props; the card searches the web and extracts the recipe itself:
+- dish: string, e.g. "classic spaghetti carbonara"
+- servings: number | null (requested serving count, or null for the recipe's default yield)
+
+Docs: ${origin}/docs/recipe`;
+}
+
 export const INSTALL_PROMPTS = {
   "area-chart": areaChartInstallPrompt,
   "bar-chart": barChartInstallPrompt,
@@ -784,6 +815,7 @@ export const INSTALL_PROMPTS = {
   quote: quoteInstallPrompt,
   "radar-chart": radarChartInstallPrompt,
   "radial-chart": radialChartInstallPrompt,
+  recipe: recipeInstallPrompt,
   scoreboard: scoreboardInstallPrompt,
   "stack-trace": stackTraceInstallPrompt,
   standings: standingsInstallPrompt,

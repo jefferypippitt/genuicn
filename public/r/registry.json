@@ -1626,6 +1626,84 @@
         }
       ],
       "docs": "Turn the card on in the chat (one line in each file, see the comments in them):\n\n  features/chat/chat-catalog.ts:   NflScoreboardCard: nflScoreboardCatalogEntry\n  features/chat/chat-registry.tsx: NflScoreboardCard: ({ props, loading }) => <LiveNflScoreboardCard team={props.team || undefined} date={props.date} streaming={loading} />\n  features/chat/chat-steps.ts:     NflScoreboardCard: nflScoreboardLookup\n\nScores load from /api/nfl-scoreboard (installed at app/api/nfl-scoreboard/route.ts), backed by ESPN's public site API. No API key needed; a game in progress refreshes its score every 30 seconds."
+    },
+    {
+      "name": "recipe",
+      "type": "registry:block",
+      "title": "Recipe",
+      "description": "A live recipe card for json-render chats: real-time web search and extraction with Parallel, Fluid Functionalism tabs for checkable scaled ingredients, step-by-step cooking mode with timers, a fluid-hover nutrition facts table, and a link back to the recipe source.",
+      "dependencies": [
+        "zod",
+        "server-only",
+        "ai",
+        "@parallel-web/ai-sdk-tools",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "utils",
+        "https://www.fluidfunctionalism.com/r/table.json",
+        "https://www.fluidfunctionalism.com/r/base/button.json",
+        "https://www.fluidfunctionalism.com/r/base/checkbox-group.json",
+        "https://www.fluidfunctionalism.com/r/base/tabs.json",
+        "https://www.fluidfunctionalism.com/r/base/tabs-subtle.json"
+      ],
+      "files": [
+        {
+          "path": "features/recipe/components/recipe-card.tsx",
+          "type": "registry:component",
+          "target": "features/recipe/components/recipe-card.tsx"
+        },
+        {
+          "path": "features/recipe/components/live-recipe-card.tsx",
+          "type": "registry:component",
+          "target": "features/recipe/components/live-recipe-card.tsx"
+        },
+        {
+          "path": "features/recipe/recipe-catalog.ts",
+          "type": "registry:lib",
+          "target": "features/recipe/recipe-catalog.ts"
+        },
+        {
+          "path": "features/recipe/recipe-steps.ts",
+          "type": "registry:lib",
+          "target": "features/recipe/recipe-steps.ts"
+        },
+        {
+          "path": "features/recipe/recipe-requests.ts",
+          "type": "registry:lib",
+          "target": "features/recipe/recipe-requests.ts"
+        },
+        {
+          "path": "features/recipe/recipe-queries.ts",
+          "type": "registry:lib",
+          "target": "features/recipe/recipe-queries.ts"
+        },
+        {
+          "path": "features/recipe/recipe-schema.ts",
+          "type": "registry:lib",
+          "target": "features/recipe/recipe-schema.ts"
+        },
+        {
+          "path": "app/api/recipe/route.ts",
+          "type": "registry:page",
+          "target": "app/api/recipe/route.ts"
+        },
+        {
+          "path": "lib/url-host.ts",
+          "type": "registry:lib",
+          "target": "lib/url-host.ts"
+        },
+        {
+          "path": "lib/card-frame.ts",
+          "type": "registry:lib",
+          "target": "lib/card-frame.ts"
+        }
+      ],
+      "envVars": {
+        "PARALLEL_API_KEY": "",
+        "AI_GATEWAY_API_KEY": ""
+      },
+      "docs": "Turn the card on in the chat (one line in each file, see the comments in them):\n\n  features/chat/chat-catalog.ts:   RecipeCard: recipeCatalogEntry\n  features/chat/chat-registry.tsx: RecipeCard: ({ props, loading }) => <LiveRecipeCard dish={props.dish || undefined} servings={props.servings} streaming={loading} />\n  features/chat/chat-steps.ts:     RecipeCard: recipeLookup\n\nRecipes load from /api/recipe (installed at app/api/recipe/route.ts). The route searches the web in real time with Parallel (PARALLEL_API_KEY) and extracts a real recipe page with a small AI Gateway model (RECIPE_MODEL, default anthropic/claude-haiku-5.5). Keep AI_GATEWAY_API_KEY set (same as chat)."
     }
   ]
 }
