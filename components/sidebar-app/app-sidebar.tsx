@@ -173,11 +173,18 @@ export const AppSidebar = ({
               <WorkspaceTile className="overflow-hidden">
                 {/* The name sits right beside the mark, so the image adds nothing for a screen reader. */}
                 <Image
-                  src="/android-chrome-192x192.png"
+                  src="/logo.svg"
                   alt=""
                   width={20}
                   height={20}
-                  className="size-full"
+                  className="size-full dark:hidden"
+                />
+                <Image
+                  src="/logo-light.svg"
+                  alt=""
+                  width={20}
+                  height={20}
+                  className="hidden size-full dark:block"
                 />
               </WorkspaceTile>
             }

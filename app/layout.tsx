@@ -16,29 +16,12 @@ const mono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono" });
 const DESCRIPTION =
   "Generative UI cards for your chatbot, installed with the shadcn CLI.";
 
-const SHARE_IMAGE = {
-  alt: "genuicn",
-  height: 630,
-  url: "/opengraph-image.png",
-  width: 1200,
-};
-
 export const metadata: Metadata = {
   description: DESCRIPTION,
-  icons: {
-    apple: "/apple-touch-icon.png",
-    icon: [
-      { sizes: "any", url: "/favicon.ico" },
-      { sizes: "16x16", type: "image/png", url: "/favicon-16x16.png" },
-      { sizes: "32x32", type: "image/png", url: "/favicon-32x32.png" },
-    ],
-  },
-  manifest: "/site.webmanifest",
   // URL.parse returns null for a malformed address instead of throwing.
   metadataBase: URL.parse(SITE_URL),
   openGraph: {
     description: DESCRIPTION,
-    images: [SHARE_IMAGE],
     siteName: "genuicn",
     title: "genuicn",
     type: "website",
@@ -47,7 +30,6 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     description: DESCRIPTION,
-    images: [SHARE_IMAGE],
     title: "genuicn",
   },
 };
